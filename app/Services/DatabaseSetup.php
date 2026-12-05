@@ -92,6 +92,11 @@ final class DatabaseSetup
                     $config['root'] . '/database/seeds/presentations.json',
                 ),
             );
+            $previewMigrations = Json::object(
+                file_get_contents(
+                    $config['root'] . '/database/seeds/template-preview-migrations.json',
+                ),
+            );
             foreach ($templates as $index => $template) {
                 $data = $defaults->{$template->id} ?? new \stdClass();
                 $data->presentation ??= $presentations->{$template->id};
@@ -115,6 +120,22 @@ final class DatabaseSetup
                     'UPDATE templates SET catalog_order=? WHERE id=? AND catalog_order IS NULL',
                     [$index, $template->id],
                 );
+                if (isset($previewMigrations->images->{$template->id})) {
+                    $db->run(
+                        'UPDATE templates SET image=? WHERE id=? AND is_custom=0 AND image=?',
+                        [
+                            $template->img,
+                            $template->id,
+                            $previewMigrations->images->{$template->id},
+                        ],
+                    );
+                }
+                foreach ($previewMigrations->photos as $previous => $replacement) {
+                    $db->run(
+                        'UPDATE templates SET data=REPLACE(data, ?, ?), revision=revision+1 WHERE id=? AND is_custom=0 AND LOCATE(?, data)>0',
+                        [$previous, $replacement, $template->id, $previous],
+                    );
+                }
                 $db->run(
                     'UPDATE templates SET data=COALESCE(data, ?), package_id=COALESCE(package_id, ?), revision=revision+1 WHERE id=? AND (data IS NULL OR package_id IS NULL)',
                     [Json::encode($data), $template->packageId, $template->id],

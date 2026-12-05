@@ -4,7 +4,7 @@
     "name": "Elegant Gold Wedding",
     "category": "Pernikahan",
     "description": "Emas hangat, bingkai klasik, dan cerita yang elegan.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85",
+    "img": "/assets/thumbnails/elegant-gold-01-dbebcf00deb2.webp",
     "packageId": "gold"
   },
   {
@@ -12,7 +12,7 @@
     "name": "Botanical Sage Wedding",
     "category": "Pernikahan",
     "description": "Hijau sage dan nuansa natural untuk hari bahagia.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/botanical-sage-01-4ebf63155ae7.webp",
     "packageId": "gold"
   },
   {
@@ -20,7 +20,7 @@
     "name": "Pastel Birthday Party",
     "category": "Ulang tahun",
     "description": "Pastel ceria dan detail manis untuk pesta istimewa.",
-    "img": "https://images.unsplash.com/photo-1530103862676-de8892b12fa6?w=1200&q=85",
+    "img": "/assets/thumbnails/pastel-birthday-01-da4e3a2861c8.webp",
     "packageId": "silver"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Rose Romance Wedding",
     "category": "Pernikahan",
     "description": "Blush romantis, bingkai floral, dan detail rose gold.",
-    "img": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1200&q=85",
+    "img": "/assets/thumbnails/rose-romance-01-52a9abdc663c.webp",
     "packageId": "gold"
   },
   {
@@ -36,7 +36,7 @@
     "name": "Midnight Celestial Wedding",
     "category": "Pernikahan",
     "description": "Biru malam, aksen bintang, dan kilau champagne.",
-    "img": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=85",
+    "img": "/assets/thumbnails/midnight-celestial-01-58a53836c497.webp",
     "packageId": "gold"
   },
   {
@@ -44,7 +44,7 @@
     "name": "Terracotta Bloom Wedding",
     "category": "Pernikahan",
     "description": "Warna tanah hangat dan bentuk organik bernuansa bohemian.",
-    "img": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1200&q=85",
+    "img": "/assets/thumbnails/terracotta-bloom-01-582aaff8d0c0.webp",
     "packageId": "gold"
   },
   {
@@ -52,7 +52,7 @@
     "name": "Ivory Pearl Wedding",
     "category": "Pernikahan",
     "description": "Putih ivory, garis halus, dan komposisi editorial minimalis.",
-    "img": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200&q=85",
+    "img": "/assets/thumbnails/ivory-pearl-01-ab1b7cfb154d.webp",
     "packageId": "gold"
   },
   {
@@ -60,7 +60,7 @@
     "name": "Little Moon Aqiqah",
     "category": "Aqiqah & khitan",
     "description": "Biru lembut, bulan sabit, dan syukur atas hadirnya si kecil.",
-    "img": "https://images.unsplash.com/photo-1544425501-799b66236316?w=1200&q=85",
+    "img": "/assets/thumbnails/little-moon-aqiqah-01-ed3ce234d55c.webp",
     "packageId": "silver"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Emerald Khitan Celebration",
     "category": "Aqiqah & khitan",
     "description": "Hijau emerald dan pola geometris untuk syukuran khitan.",
-    "img": "https://images.unsplash.com/photo-1544425501-799b66236316?w=1200&q=85",
+    "img": "/assets/thumbnails/emerald-khitan-01-60a2f8b5041c.webp",
     "packageId": "silver"
   },
   {
@@ -76,7 +76,7 @@
     "name": "Cosmic Birthday Adventure",
     "category": "Ulang tahun",
     "description": "Ungu galaksi, bintang berkilau, dan pesta petualangan luar angkasa.",
-    "img": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=1200&q=85",
+    "img": "/assets/thumbnails/cosmic-birthday-01-f0ce6b9fe8c9.webp",
     "packageId": "silver"
   },
   {
@@ -84,7 +84,7 @@
     "name": "Lavender Vow Wedding",
     "category": "Pernikahan",
     "description": "Lavender lembut, rangkaian bunga, dan nuansa romantis.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85",
+    "img": "/assets/thumbnails/lavender-vow-01-a76207b08c65.webp",
     "packageId": "gold"
   },
   {
@@ -92,7 +92,7 @@
     "name": "Coastal Promise Wedding",
     "category": "Pernikahan",
     "description": "Warna laut yang tenang dan aksen pesisir yang segar.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/coastal-promise-01-bcee8a17b058.webp",
     "packageId": "gold"
   },
   {
@@ -100,7 +100,7 @@
     "name": "Garden Party Birthday",
     "category": "Ulang tahun",
     "description": "Pesta taman penuh bunga, warna hangat, dan keceriaan.",
-    "img": "https://images.unsplash.com/photo-1530103862676-de8892b12fa6?w=1200&q=85",
+    "img": "/assets/thumbnails/garden-party-birthday-01-75c07336985b.webp",
     "packageId": "silver"
   },
   {
@@ -108,7 +108,7 @@
     "name": "Sunflower Vow Wedding",
     "category": "Pernikahan",
     "description": "Bunga matahari, dedaunan alami, dan nuansa hangat untuk hari istimewa.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/sunflower-vow-01-03a476e26dd8.webp",
     "packageId": "gold"
   },
   {
@@ -116,7 +116,7 @@
     "name": "Burgundy Vow Wedding",
     "category": "Pernikahan",
     "description": "Merah hati, aksen champagne, dan suasana romantis yang berkelas.",
-    "img": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1200&q=85",
+    "img": "/assets/thumbnails/burgundy-vow-01-8a901ef2805b.webp",
     "packageId": "gold"
   },
   {
@@ -124,7 +124,7 @@
     "name": "Pink Blush Wedding",
     "category": "Pernikahan",
     "description": "Nuansa pink lembut, aksen mawar, dan detail manis yang elegan.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/pink-blush-01-d95bc965687c.webp",
     "packageId": "gold"
   },
   {
@@ -132,7 +132,7 @@
     "name": "Sunda Siger Wedding",
     "category": "Pernikahan",
     "description": "Ornamen siger, kujang, dan janur dalam nuansa hijau hutan dan emas.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/sunda-siger-01-283e17463ae5.webp",
     "packageId": "gold"
   },
   {
@@ -140,7 +140,7 @@
     "name": "Jawa Paes Wedding",
     "category": "Pernikahan",
     "description": "Batik, kembar mayang, blangkon, dan paes dalam nuansa cokelat dan emas.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/jawa-paes-01-824de8e6c7dc.webp",
     "packageId": "gold"
   },
   {
@@ -148,7 +148,7 @@
     "name": "Black Gold Wedding",
     "category": "Pernikahan",
     "description": "Hitam pekat, detail emas, dan bingkai klasik untuk perayaan yang megah.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85",
+    "img": "/assets/thumbnails/black-gold-01-afc15d752781.webp",
     "packageId": "gold"
   },
   {
@@ -156,7 +156,7 @@
     "name": "White Gold Wedding",
     "category": "Pernikahan",
     "description": "Putih mutiara, aksen emas lembut, dan komposisi lapang yang anggun.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/white-gold-01-b3afdb12878d.webp",
     "packageId": "gold"
   },
   {
@@ -164,7 +164,7 @@
     "name": "Minangkabau Wedding",
     "category": "Pernikahan",
     "description": "Merah marun dan emas dengan ornamen rumah gadang, songket, deta, dan mahkota.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/minangkabau-01-f977a0ad2f8e.webp",
     "packageId": "gold"
   },
   {
@@ -172,7 +172,7 @@
     "name": "Betawi Wedding",
     "category": "Pernikahan",
     "description": "Hijau tua, merah, dan emas dengan safa, mahkota, kain Betawi, serta pelaminan.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85",
+    "img": "/assets/thumbnails/betawi-01-a05f521902ea.webp",
     "packageId": "gold"
   },
   {
@@ -180,7 +180,7 @@
     "name": "Bali Wedding",
     "category": "Pernikahan",
     "description": "Putih gading dan emas antik dengan destar, mahkota, bokor, serta ukiran Bali.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85",
+    "img": "/assets/thumbnails/bali-01-f0da7bc558d5.webp",
     "packageId": "gold"
   },
   {
@@ -189,7 +189,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Merah delima dan emas dengan mahkota, kain Palembang, pending, serta tepak.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/palembang-01-e86e1fbd75bb.webp"
   },
   {
     "id": "makasar-01",
@@ -197,7 +197,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Hijau zamrud dan emas dengan passapu, pinang goyang, genno susun, serta kain Makasar.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/makasar-01-d159c4657d20.webp"
   },
   {
     "id": "batak-01",
@@ -205,7 +205,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Hitam arang, merah, dan tembaga dengan kain Batak, sortali, pinar, serta ornamen ukiran.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/batak-01-f3606131a9ac.webp"
   },
   {
     "id": "aceh-01",
@@ -213,7 +213,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Hitam hangat, merah, dan emas dengan kupiah, mahkota, rencong, serta ornamen kain Aceh.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/aceh-01-e75c5829b5ec.webp"
   },
   {
     "id": "papua-01",
@@ -221,7 +221,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Warna pasir dan kayu dengan lukisan kulit kayu Asei, noken, tifa, serta manik-manik.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/papua-01-b948c636dda3.webp"
   },
   {
     "id": "cream-pink-birthday-01",
@@ -229,7 +229,7 @@
     "category": "Ulang tahun",
     "packageId": "silver",
     "description": "Krem hangat dan pink pastel dengan balon, kue, pita, serta kejutan kecil yang ceria.",
-    "img": "https://images.unsplash.com/photo-1530103862676-de8892b12fa6?w=1200&q=85"
+    "img": "/assets/thumbnails/cream-pink-birthday-01-b668caeeb35a.webp"
   },
   {
     "id": "black-gold-luxury-birthday-01",
@@ -237,7 +237,7 @@
     "category": "Ulang tahun",
     "packageId": "silver",
     "description": "Hitam elegan dan emas champagne dengan balon, kue, bintang, serta kado untuk pesta berkelas.",
-    "img": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=1200&q=85"
+    "img": "/assets/thumbnails/black-gold-luxury-birthday-01-78fb0c973283.webp"
   },
   {
     "id": "cute-boy-birthday-01",
@@ -245,7 +245,7 @@
     "category": "Ulang tahun",
     "packageId": "silver",
     "description": "Biru ceria, mint, dan bintang kuning dengan balon, kue, serta kado untuk si kecil.",
-    "img": "https://images.unsplash.com/photo-1530103862676-de8892b12fa6?w=1200&q=85"
+    "img": "/assets/thumbnails/cute-boy-birthday-01-a2cbd3f63805.webp"
   },
   {
     "id": "cute-girl-birthday-01",
@@ -253,7 +253,7 @@
     "category": "Ulang tahun",
     "packageId": "silver",
     "description": "Pink lembut, lavender, dan pita manis dengan balon serta kue untuk pesta kecil yang ceria.",
-    "img": "https://images.unsplash.com/photo-1530103862676-de8892b12fa6?w=1200&q=85"
+    "img": "/assets/thumbnails/cute-girl-birthday-01-f6f7e997a191.webp"
   },
   {
     "id": "rose-gold-elegant-birthday-01",
@@ -261,7 +261,7 @@
     "category": "Ulang tahun",
     "packageId": "silver",
     "description": "Blush, champagne, dan emas mawar dengan balon, pita, serta detail pesta yang anggun.",
-    "img": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=1200&q=85"
+    "img": "/assets/thumbnails/rose-gold-elegant-birthday-01-75e24a05bb21.webp"
   },
   {
     "id": "royal-gold-luxury-01",
@@ -269,7 +269,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Ivory dan emas hangat dengan mahkota, mutiara, ukiran klasik, dan lilin untuk pernikahan yang megah.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85"
+    "img": "/assets/thumbnails/royal-gold-luxury-01-60b95f97347d.webp"
   },
   {
     "id": "rustic-boho-wedding-01",
@@ -277,7 +277,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Krem hangat, sage, dan kayu dengan dedaunan kering, lentera, serta rangkaian bunga rustic.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/rustic-boho-wedding-01-5b84ec6e32c7.webp"
   },
   {
     "id": "islamic-elegant-wedding-01",
@@ -285,7 +285,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Hijau zamrud, ivory, dan emas dengan lengkung geometris, lampion, bunga, serta detail cincin.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85"
+    "img": "/assets/thumbnails/islamic-elegant-wedding-01-ffe1c8602edf.webp"
   },
   {
     "id": "celestial-moon-and-star-01",
@@ -293,7 +293,7 @@
     "category": "Pernikahan",
     "packageId": "gold",
     "description": "Biru malam dan emas dengan bulan sabit, bintang, kristal, serta bunga untuk pernikahan yang romantis.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85"
+    "img": "/assets/thumbnails/celestial-moon-and-star-01-8369430ccb2d.webp"
   },
   {
     "id": "platinum-aurora-01",
@@ -301,7 +301,7 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Biru malam, cahaya aurora, dan detail bulan dengan cover segel surat, countdown cincin, serta galeri layar penuh.",
-    "img": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-aurora-01-c7fef73a066b.webp"
   },
   {
     "id": "platinum-champagne-01",
@@ -309,7 +309,7 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Ivory dan champagne dengan bingkai editorial, bunga royal, cover segel surat, countdown cincin, serta galeri layar penuh.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-champagne-01-a1769f862e54.webp"
   },
   {
     "id": "platinum-sunda-01",
@@ -317,7 +317,7 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Adat Sunda dengan tugu, lanskap berlapis, amplop batik, animasi dedaunan, dan galeri foto Platinum.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-sunda-01-b319aca030ac.webp"
   },
   {
     "id": "platinum-jawa-01",
@@ -325,7 +325,7 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Adat Jawa dengan pendopo, ukiran batik, kembar mayang, cover surat, lanskap bergerak, dan galeri foto Platinum.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-jawa-01-6b01b9b01041.webp"
   },
   {
     "id": "platinum-minangkabau-01",
@@ -333,7 +333,7 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Merah dan emas Minangkabau dengan rumah adat, lanskap berlapis, amplop songket, animasi dedaunan, dan galeri foto Platinum.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-minangkabau-01-7669e352318f.webp"
   },
   {
     "id": "platinum-palembang-01",
@@ -341,7 +341,7 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Merah delima dan emas Palembang dengan tugu, tepak, pending, amplop songket, lanskap berlapis, dan galeri foto Platinum.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-palembang-01-3947d827f667.webp"
   },
   {
     "id": "platinum-nusantara-01",
@@ -349,14 +349,14 @@
     "category": "Pernikahan",
     "packageId": "platinum",
     "description": "Zamrud dan emas dengan gerbang candi, lanskap tropis, bunga merah-putih, amplop batik, serta galeri foto Platinum.",
-    "img": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=85"
+    "img": "/assets/thumbnails/platinum-nusantara-01-3ce0fdff218a.webp"
   },
   {
     "id": "olive-garden-wedding-01",
     "name": "Olive Garden Wedding",
     "category": "Pernikahan",
     "description": "Kebun zaitun, bunga ivory, dan suasana hangat taman Italia.",
-    "img": "/assets/png/olive_garden_wedding/sampul.webp",
+    "img": "/assets/thumbnails/olive-garden-wedding-01-4dde4b3ab059.webp",
     "packageId": "gold"
   },
   {
@@ -364,7 +364,7 @@
     "name": "Blue Porcelain Wedding",
     "category": "Pernikahan",
     "description": "Porselen biru putih, hydrangea, dan tata letak surat yang klasik.",
-    "img": "/assets/png/blue_porcelain_wedding/sampul.webp",
+    "img": "/assets/thumbnails/blue-porcelain-wedding-01-433a7905e2ba.webp",
     "packageId": "gold"
   },
   {
@@ -372,7 +372,7 @@
     "name": "Little Safari Birthday",
     "category": "Ulang tahun",
     "description": "Petualangan safari dengan jerapah, gajah, dan dedaunan hijau pastel.",
-    "img": "/assets/png/little_safari_birthday/sampul.webp",
+    "img": "/assets/thumbnails/little-safari-birthday-01-5d34dc62bbb1.webp",
     "packageId": "silver"
   }
 ]
