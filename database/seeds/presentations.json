@@ -1810,5 +1810,113 @@
       "wishes": 2,
       "experience": "platinum"
     }
+  },
+  "buttercream-daisy-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-buttercream-daisy",
+    "palette": [
+      "#fff7df",
+      "#aa8143",
+      "#f1e4bc"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 2,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 6,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "crimson-peony-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-crimson-peony",
+    "palette": [
+      "#381c2a",
+      "#d2ad75",
+      "#522738"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 10,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "sage-camellia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-sage-camellia",
+    "palette": [
+      "#f0f4e8",
+      "#8b774f",
+      "#dfe7d3"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 1,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 9,
+      "gift": 1,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "platinum-moonlit-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-moonlit",
+    "palette": [
+      "#18263f",
+      "#d0bea0",
+      "#2a3d5c"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-azure-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-azure",
+    "palette": [
+      "#eff7f5",
+      "#9d8659",
+      "#dcebe7"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
   }
 }

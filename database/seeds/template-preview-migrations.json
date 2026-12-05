@@ -89,7 +89,12 @@
     "teal-lotus-wedding-01": "/assets/png/teal_lotus/latar.webp",
     "chocolate-dahlia-wedding-01": "/assets/png/chocolate_dahlia/latar.webp",
     "platinum-vineyard-01": "/assets/png/amber_vineyard/latar.webp",
-    "platinum-opal-01": "/assets/png/opal_lotus_lake/latar.webp"
+    "platinum-opal-01": "/assets/png/opal_lotus_lake/latar.webp",
+    "buttercream-daisy-wedding-01": "/assets/png/buttercream_daisy/latar.webp",
+    "crimson-peony-wedding-01": "/assets/png/crimson_peony/latar.webp",
+    "sage-camellia-wedding-01": "/assets/png/sage_camellia/latar.webp",
+    "platinum-moonlit-01": "/assets/png/moonlit_conservatory/latar.webp",
+    "platinum-azure-01": "/assets/png/azure_cliff_estate/latar.webp"
   },
   "photos": {
     "https://images.unsplash.com/photo-1530103862676-de8892b12fa6": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3",

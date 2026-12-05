@@ -718,5 +718,45 @@
     "packageId": "platinum",
     "description": "Paviliun danau ivory, teratai blush, pohon willow, lanskap aqua berlapis, dan pengalaman Platinum.",
     "img": "/assets/thumbnails/platinum-opal-01-c8f7891799f9.webp"
+  },
+  {
+    "id": "buttercream-daisy-wedding-01",
+    "name": "Buttercream Daisy Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Daisy ivory dengan pusat kuning keemasan, chamomile, vas keramik buttercream, dan galeri kenangan.",
+    "img": "/assets/thumbnails/buttercream-daisy-wedding-01-f2325b3d2447.webp"
+  },
+  {
+    "id": "crimson-peony-wedding-01",
+    "name": "Crimson Peony Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Peony crimson dan ivory, aksen emas antik, latar burgundy, serta galeri foto spotlight.",
+    "img": "/assets/thumbnails/crimson-peony-wedding-01-d697c9e30919.webp"
+  },
+  {
+    "id": "sage-camellia-wedding-01",
+    "name": "Sage Camellia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Camellia ivory dan daun sage, kertas hijau lembut, vas porselen, serta galeri bertumpuk yang interaktif.",
+    "img": "/assets/thumbnails/sage-camellia-wedding-01-ef43cee9fea5.webp"
+  },
+  {
+    "id": "platinum-moonlit-01",
+    "name": "Moonlit Conservatory Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah kaca berkubah ivory, wisteria lavender, pepohonan biru, langit bulan sabit, dan pengalaman Platinum.",
+    "img": "/assets/thumbnails/platinum-moonlit-01-3ae800c5d9be.webp"
+  },
+  {
+    "id": "platinum-azure-01",
+    "name": "Azure Cliff Estate Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Vila ivory tepi laut, pohon olive, bougainvillea putih, tebing Mediterania, dan lanskap Platinum berlapis.",
+    "img": "/assets/thumbnails/platinum-azure-01-36bad774feab.webp"
   }
 ]
