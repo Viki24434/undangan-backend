@@ -5417,5 +5417,442 @@
         "source": ""
       }
     ]
+  },
+  "apricot-anemone-wedding-01": {
+    "image": "/assets/png/apricot_anemone/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Alden",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Naya",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2026",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Apricot Anemone Garden",
+        "address": "Jakarta Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Apricot Anemone Garden",
+        "address": "Jakarta Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "title": "Alden & Naya"
+  },
+  "indigo-batik-wedding-01": {
+    "image": "/assets/png/indigo_batik/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Bagas",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Anindita",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2026",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Indigo Batik Garden",
+        "address": "Jakarta Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Indigo Batik Garden",
+        "address": "Jakarta Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "title": "Bagas & Anindita"
+  },
+  "protea-desert-wedding-01": {
+    "image": "/assets/png/protea_desert/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Darian",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Savana",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2026",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Protea Desert Garden",
+        "address": "Jakarta Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Protea Desert Garden",
+        "address": "Jakarta Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "title": "Darian & Savana"
+  },
+  "platinum-willow-01": {
+    "image": "/assets/png/enchanted_willow/latar.webp",
+    "date": "Sabtu, 26 Februari 2028",
+    "targetDate": "2028-02-26T09:00:00+07:00",
+    "groom": {
+      "name": "Evan",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Elora",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Saat cerita bermula",
+        "description": "Sebuah pertemuan sederhana berubah menjadi percakapan yang selalu ingin kami lanjutkan."
+      },
+      {
+        "date": "2026",
+        "title": "Memilih untuk sejalan",
+        "description": "Dalam banyak perjalanan dan hal kecil sehari-hari, kami menemukan rumah pada satu sama lain."
+      },
+      {
+        "date": "2028",
+        "title": "Bab yang baru",
+        "description": "Kini kami melangkah bersama, membawa cinta dan doa orang-orang tersayang ke dalam cerita berikutnya."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "09.00 - 10.30 WIB",
+        "venue": "Enchanted Willow Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "18.00 - 21.00 WIB",
+        "venue": "Enchanted Willow Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Evan & Elora",
+    "musicEnabled": true,
+    "musicUrl": "",
+    "agenda": [
+      {
+        "time": "08.30",
+        "title": "Penyambutan keluarga",
+        "description": "Bersiap untuk prosesi bersama keluarga terdekat."
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah",
+        "description": "Mengikat janji untuk perjalanan seumur hidup."
+      },
+      {
+        "time": "18.00",
+        "title": "Resepsi dan makan malam",
+        "description": "Merayakan kebahagiaan bersama tamu undangan."
+      }
+    ],
+    "prayers": [
+      {
+        "title": "Doa untuk perjalanan kami",
+        "text": "Semoga rumah yang kami bangun selalu dipenuhi kasih, kesabaran, dan rasa syukur.",
+        "arabic": "",
+        "source": ""
+      }
+    ]
+  },
+  "platinum-coral-01": {
+    "image": "/assets/png/coral_coast_pavilion/latar.webp",
+    "date": "Sabtu, 26 Februari 2028",
+    "targetDate": "2028-02-26T09:00:00+07:00",
+    "groom": {
+      "name": "Keanu",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Aurelia",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Saat cerita bermula",
+        "description": "Sebuah pertemuan sederhana berubah menjadi percakapan yang selalu ingin kami lanjutkan."
+      },
+      {
+        "date": "2026",
+        "title": "Memilih untuk sejalan",
+        "description": "Dalam banyak perjalanan dan hal kecil sehari-hari, kami menemukan rumah pada satu sama lain."
+      },
+      {
+        "date": "2028",
+        "title": "Bab yang baru",
+        "description": "Kini kami melangkah bersama, membawa cinta dan doa orang-orang tersayang ke dalam cerita berikutnya."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "09.00 - 10.30 WIB",
+        "venue": "Coral Coast Pavilion Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "18.00 - 21.00 WIB",
+        "venue": "Coral Coast Pavilion Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Keanu & Aurelia",
+    "musicEnabled": true,
+    "musicUrl": "",
+    "agenda": [
+      {
+        "time": "08.30",
+        "title": "Penyambutan keluarga",
+        "description": "Bersiap untuk prosesi bersama keluarga terdekat."
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah",
+        "description": "Mengikat janji untuk perjalanan seumur hidup."
+      },
+      {
+        "time": "18.00",
+        "title": "Resepsi dan makan malam",
+        "description": "Merayakan kebahagiaan bersama tamu undangan."
+      }
+    ],
+    "prayers": [
+      {
+        "title": "Doa untuk perjalanan kami",
+        "text": "Semoga rumah yang kami bangun selalu dipenuhi kasih, kesabaran, dan rasa syukur.",
+        "arabic": "",
+        "source": ""
+      }
+    ]
   }
 }

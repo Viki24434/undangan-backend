@@ -638,5 +638,45 @@
     "packageId": "platinum",
     "description": "Istana ivory, pohon fir bersalju, mawar putih, lanskap musim dingin, dan galeri Platinum.",
     "img": "/assets/thumbnails/platinum-winter-01-7b20c5b660c5.webp"
+  },
+  {
+    "id": "apricot-anemone-wedding-01",
+    "name": "Apricot Anemone Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Anemone apricot dan ivory dengan daun sage, tekstur kertas hangat, dan galeri kenangan.",
+    "img": "/assets/thumbnails/apricot-anemone-wedding-01-a854f5d07bdf.webp"
+  },
+  {
+    "id": "indigo-batik-wedding-01",
+    "name": "Indigo Batik Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Motif tekstil terinspirasi batik indigo dan ivory dengan simpul emas serta bunga melati.",
+    "img": "/assets/thumbnails/indigo-batik-wedding-01-30e35d420501.webp"
+  },
+  {
+    "id": "protea-desert-wedding-01",
+    "name": "Protea Desert Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Protea ivory dan terracotta, palem kering, serta vas tanah liat dengan nuansa gurun yang hangat.",
+    "img": "/assets/thumbnails/protea-desert-wedding-01-3bade76254be.webp"
+  },
+  {
+    "id": "platinum-willow-01",
+    "name": "Enchanted Willow Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun ivory, pohon willow, taman hutan berlapis, cover amplop, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-willow-01-fe7db96a866f.webp"
+  },
+  {
+    "id": "platinum-coral-01",
+    "name": "Coral Coast Pavilion Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun pesisir, palem, bougainvillea coral, langit matahari terbit, dan galeri Platinum.",
+    "img": "/assets/thumbnails/platinum-coral-01-540f1e8e6593.webp"
   }
 ]
