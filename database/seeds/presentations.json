@@ -965,5 +965,71 @@
       "wishes": 2,
       "experience": "platinum"
     }
+  },
+  "autumn-dahlia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-autumn-dahlia",
+    "palette": [
+      "#fff7ed",
+      "#a65936",
+      "#f0dfcd"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 6,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "magnolia-noir-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-magnolia-noir",
+    "palette": [
+      "#1e2422",
+      "#cdb582",
+      "#2b3330"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 9,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 3,
+      "closing": 2
+    }
+  },
+  "tropical-hibiscus-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-tropical-hibiscus",
+    "palette": [
+      "#f4faf5",
+      "#bd6759",
+      "#dfede4"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 7,
+      "gift": 1,
+      "wishes": 1,
+      "intro": 1,
+      "closing": 1
+    }
   }
 }

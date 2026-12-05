@@ -390,5 +390,29 @@
     "packageId": "platinum",
     "description": "Rumah kaca emerald dengan detail emas, anggrek putih, cover surat, lanskap taman, dan galeri sinematik Platinum.",
     "img": "/assets/thumbnails/platinum-emerald-01-ad479c62ec84.webp"
+  },
+  {
+    "id": "autumn-dahlia-wedding-01",
+    "name": "Autumn Dahlia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Dahlia tembaga, mawar peach, dan dedaunan musim gugur dengan frame lengkung hangat serta galeri masonry.",
+    "img": "/assets/thumbnails/autumn-dahlia-wedding-01-3bfac8cc57d7.webp"
+  },
+  {
+    "id": "magnolia-noir-wedding-01",
+    "name": "Magnolia Noir Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Magnolia ivory di atas charcoal dan emas champagne, cover kartu korespondensi, serta galeri tumpukan foto.",
+    "img": "/assets/thumbnails/magnolia-noir-wedding-01-a7830d260b24.webp"
+  },
+  {
+    "id": "tropical-hibiscus-wedding-01",
+    "name": "Tropical Hibiscus Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Hibiscus coral, kamboja ivory, dan daun tropis dengan nuansa teal segar, frame oval, serta galeri polaroid.",
+    "img": "/assets/thumbnails/tropical-hibiscus-wedding-01-4f040736c197.webp"
   }
 ]

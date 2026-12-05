@@ -3170,5 +3170,272 @@
         "source": ""
       }
     ]
+  },
+  "autumn-dahlia-wedding-01": {
+    "image": "/assets/png/autumn_dahlia_wedding/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Rafi",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Anindya",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2028",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Autumn Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Autumn Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "musicEnabled": true
+  },
+  "magnolia-noir-wedding-01": {
+    "image": "/assets/png/magnolia_noir_wedding/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Leon",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Amara",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2028",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "The Magnolia Ballroom",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "The Magnolia Ballroom",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "zoom",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "musicEnabled": true
+  },
+  "tropical-hibiscus-wedding-01": {
+    "image": "/assets/png/tropical_hibiscus_wedding/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Reza",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Talia",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2028",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Hibiscus Beach Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Hibiscus Beach Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "musicEnabled": true
   }
 }
