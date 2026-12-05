@@ -678,5 +678,45 @@
     "packageId": "platinum",
     "description": "Paviliun pesisir, palem, bougainvillea coral, langit matahari terbit, dan galeri Platinum.",
     "img": "/assets/thumbnails/platinum-coral-01-540f1e8e6593.webp"
+  },
+  {
+    "id": "sunset-poppy-wedding-01",
+    "name": "Sunset Poppy Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Poppy coral dan ivory, dedaunan sage, kertas hangat, serta galeri kenangan bernuansa senja.",
+    "img": "/assets/thumbnails/sunset-poppy-wedding-01-668f4eb485ed.webp"
+  },
+  {
+    "id": "teal-lotus-wedding-01",
+    "name": "Teal Lotus Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Teratai blush dan ivory dengan daun jade, teal pekat, aksen emas, dan galeri editorial.",
+    "img": "/assets/thumbnails/teal-lotus-wedding-01-ff3906e06abe.webp"
+  },
+  {
+    "id": "chocolate-dahlia-wedding-01",
+    "name": "Chocolate Dahlia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Dahlia cokelat dan ivory, daun olive, vas keramik, serta nuansa kertas krem yang hangat.",
+    "img": "/assets/thumbnails/chocolate-dahlia-wedding-01-76bfa15cfbce.webp"
+  },
+  {
+    "id": "platinum-vineyard-01",
+    "name": "Amber Vineyard Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Pergola ivory, kebun anggur amber, cypress, langit senja, amplop interaktif, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-vineyard-01-487c2100327e.webp"
+  },
+  {
+    "id": "platinum-opal-01",
+    "name": "Opal Lotus Lake Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun danau ivory, teratai blush, pohon willow, lanskap aqua berlapis, dan pengalaman Platinum.",
+    "img": "/assets/thumbnails/platinum-opal-01-c8f7891799f9.webp"
   }
 ]
