@@ -58,6 +58,8 @@
   },
   "photos": {
     "https://images.unsplash.com/photo-1530103862676-de8892b12fa6": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3",
-    "https://images.unsplash.com/photo-1544425501-799b66236316": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4"
+    "https://images.unsplash.com/photo-1544425501-799b66236316": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4",
+    "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80": "/assets/images/defaults/pengantin_pria.webp",
+    "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80": "/assets/images/defaults/pengantin_wanita.webp"
   }
 }
