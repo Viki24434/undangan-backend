@@ -526,5 +526,37 @@
     "packageId": "gold",
     "description": "Lamaran romantis dusty pink dan ivory, dengan mawar, kotak cincin, bagian pasangan, serta cerita pertemuan.",
     "img": "/assets/thumbnails/engagement-bloom-01-39dc3e216edd.webp"
+  },
+  {
+    "id": "dino-explorer-birthday-01",
+    "name": "Dino Explorer Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pesta dinosaurus sage dan krem, dengan brachiosaurus, triceratops, hutan kecil, dan nuansa petualangan.",
+    "img": "/assets/thumbnails/dino-explorer-birthday-01-739a65cdee1d.webp"
+  },
+  {
+    "id": "space-adventure-birthday-01",
+    "name": "Space Adventure Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Petualangan ulang tahun navy dan teal dengan roket, astronaut, rover, serta planet bergaya clay.",
+    "img": "/assets/thumbnails/space-adventure-birthday-01-d2d80cf50e94.webp"
+  },
+  {
+    "id": "princess-castle-birthday-01",
+    "name": "Princess Castle Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pesta kastel dongeng dusty pink dan lavender, dengan mawar ivory, angsa, mahkota, dan pita lembut.",
+    "img": "/assets/thumbnails/princess-castle-birthday-01-3336809dadfe.webp"
+  },
+  {
+    "id": "anniversary-golden-memories-01",
+    "name": "Anniversary Golden Memories",
+    "category": "Anniversary",
+    "packageId": "silver",
+    "description": "Anniversary champagne dan emas dengan mawar ivory, bingkai kenangan, lilin, serta ornamen cincin.",
+    "img": "/assets/thumbnails/anniversary-golden-memories-01-ca735804b1d0.webp"
   }
 ]

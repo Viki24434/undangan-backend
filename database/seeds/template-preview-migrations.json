@@ -65,7 +65,11 @@
     "graduation-academy-01": "/assets/png/graduation_academy/latar.webp",
     "grand-opening-atelier-01": "/assets/png/grand_opening_atelier/latar.webp",
     "home-sweet-home-01": "/assets/png/home_sweet_home/latar.webp",
-    "engagement-bloom-01": "/assets/png/engagement_bloom/latar.webp"
+    "engagement-bloom-01": "/assets/png/engagement_bloom/latar.webp",
+    "dino-explorer-birthday-01": "/assets/png/dino_explorer_birthday/latar.webp",
+    "space-adventure-birthday-01": "/assets/png/space_adventure_birthday/latar.webp",
+    "princess-castle-birthday-01": "/assets/png/princess_castle_birthday/latar.webp",
+    "anniversary-golden-memories-01": "/assets/png/anniversary_golden_memories/latar.webp"
   },
   "photos": {
     "https://images.unsplash.com/photo-1530103862676-de8892b12fa6": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3",

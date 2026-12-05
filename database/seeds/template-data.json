@@ -4401,5 +4401,253 @@
     "title": "Raka & Nadine",
     "subtitle": "THE ENGAGEMENT CELEBRATION",
     "musicEnabled": true
+  },
+  "dino-explorer-birthday-01": {
+    "title": "Theo turns 4!",
+    "subtitle": "LET THE DINO ADVENTURE BEGIN",
+    "date": "Minggu, 11 Juni 2028",
+    "targetDate": "2028-06-11T15:00:00+07:00",
+    "honoree": "Theo",
+    "honoreeLabel": "Penjelajah kecil kita",
+    "family": "Bersama Ayah, Ibu, dan sahabat kecil tersayang",
+    "monogram": "T / 4",
+    "symbol": "✦",
+    "eyebrow": "A LITTLE EXPLORER, A BIG ADVENTURE",
+    "heading": "Empat tahun, petualangan baru dimulai.",
+    "introduction": "Siapkan semangat petualanganmu! Yuk, rayakan ulang tahun Theo bersama dinosaurus kecil, permainan seru, dan teman-teman tersayang.",
+    "image": "/assets/png/dino_explorer_birthday/latar.webp",
+    "photos": [
+      "/assets/png/dino_explorer_birthday/hiasan.png",
+      "/assets/png/dino_explorer_birthday/bawah.png",
+      "/assets/png/dino_explorer_birthday/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Dino Birthday Adventure",
+        "date": "Minggu, 11 Juni 2028",
+        "time": "15.00–18.00 WIB",
+        "venue": "Taman Petualang",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dress code",
+        "description": "Hijau sage, krem, atau warna bumi favoritmu."
+      },
+      {
+        "title": "Untuk penjelajah kecil",
+        "description": "Kenakan sepatu nyaman dan datang bersama pendamping."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "space-adventure-birthday-01": {
+    "title": "Arka turns 6!",
+    "subtitle": "READY FOR LIFT OFF",
+    "date": "Minggu, 9 Juli 2028",
+    "targetDate": "2028-07-09T15:00:00+07:00",
+    "honoree": "Arka",
+    "honoreeLabel": "Komandan misi hari ini",
+    "family": "Bersama keluarga dan para astronaut kecil tersayang",
+    "monogram": "A / 6",
+    "symbol": "✧",
+    "eyebrow": "ONE SMALL PARTY, ONE BIG ADVENTURE",
+    "heading": "Enam tahun, sejuta mimpi setinggi bintang.",
+    "introduction": "Hitung mundur dimulai! Kami mengundangmu merayakan ulang tahun Arka dalam petualangan luar angkasa penuh tawa, permainan, dan kejutan kecil.",
+    "image": "/assets/png/space_adventure_birthday/latar.webp",
+    "photos": [
+      "/assets/png/space_adventure_birthday/hiasan.png",
+      "/assets/png/space_adventure_birthday/bawah.png",
+      "/assets/png/space_adventure_birthday/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Space Birthday Mission",
+        "date": "Minggu, 9 Juli 2028",
+        "time": "15.00–18.00 WIB",
+        "venue": "Galaxy Play Hall",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dress code",
+        "description": "Navy, teal, ivory, atau busana bertema luar angkasa."
+      },
+      {
+        "title": "Untuk kru kecil",
+        "description": "Datang bersama pendamping dan bersiap untuk permainan seru."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "princess-castle-birthday-01": {
+    "title": "Princess Livia",
+    "subtitle": "A FAIRY TALE BIRTHDAY CELEBRATION",
+    "date": "Minggu, 13 Agustus 2028",
+    "targetDate": "2028-08-13T15:00:00+07:00",
+    "honoree": "Livia",
+    "honoreeLabel": "Bintang kecil hari ini",
+    "family": "Bersama Ayah, Ibu, keluarga dan sahabat tersayang",
+    "monogram": "L",
+    "symbol": "♡",
+    "eyebrow": "A LITTLE MAGIC FOR A SPECIAL DAY",
+    "heading": "Hari istimewa dalam cerita yang penuh warna.",
+    "introduction": "Dengan penuh sukacita, kami mengundangmu merayakan ulang tahun Livia. Mari berbagi tawa dan kenangan manis dalam pesta kastel kecil yang hangat dan ceria.",
+    "image": "/assets/png/princess_castle_birthday/latar.webp",
+    "photos": [
+      "/assets/png/princess_castle_birthday/hiasan.png",
+      "/assets/png/princess_castle_birthday/bawah.png",
+      "/assets/png/princess_castle_birthday/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Princess Birthday Party",
+        "date": "Minggu, 13 Agustus 2028",
+        "time": "15.00–18.00 WIB",
+        "venue": "Little Castle Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dress code",
+        "description": "Dusty pink, lavender, ivory, atau warna pastel favoritmu."
+      },
+      {
+        "title": "Untuk sahabat kecil",
+        "description": "Pilih pakaian yang nyaman untuk bermain dan menikmati pesta."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "anniversary-golden-memories-01": {
+    "title": "20 Tahun Bersama",
+    "subtitle": "A LOVE WORTH CELEBRATING",
+    "date": "Minggu, 12 November 2028",
+    "targetDate": "2028-11-12T18:00:00+07:00",
+    "honoree": "Nanda & Raisa",
+    "honoreeLabel": "Dengan penuh kasih",
+    "family": "Bersama keluarga dan sahabat tersayang",
+    "monogram": "N / R",
+    "symbol": "♡",
+    "eyebrow": "MENYIMPAN KENANGAN, MERAYAKAN KEBERSAMAAN",
+    "heading": "Dua puluh tahun, satu cerita yang terus bertumbuh.",
+    "introduction": "Setiap tahun membawa cerita, tawa, dan pelajaran berharga. Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk merayakan dua puluh tahun kebersamaan kami.",
+    "image": "/assets/png/anniversary_golden_memories/latar.webp",
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80"
+    ],
+    "events": [
+      {
+        "title": "Jamuan Anniversary",
+        "date": "Minggu, 12 November 2028",
+        "time": "18.00–21.00 WIB",
+        "venue": "Golden Memories Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Busana",
+        "description": "Champagne, ivory, emas, atau pakaian rapi pilihanmu."
+      },
+      {
+        "title": "Suasana acara",
+        "description": "Makan malam, berbagi kenangan, dan foto bersama keluarga."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
   }
 }

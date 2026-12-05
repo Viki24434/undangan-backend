@@ -1315,5 +1315,81 @@
       "intro": 2,
       "closing": 2
     }
+  },
+  "dino-explorer-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-dino-explorer",
+    "palette": [
+      "#f6f5e9",
+      "#8b653d",
+      "#e3ead4"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 1,
+      "countdown": 4,
+      "gallery": 6,
+      "wishes": 1,
+      "closing": 3
+    }
+  },
+  "space-adventure-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-space-adventure",
+    "palette": [
+      "#14263b",
+      "#e1ae68",
+      "#233d52"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 10,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "princess-castle-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-princess-castle",
+    "palette": [
+      "#fff5f2",
+      "#a76584",
+      "#f1e2ee"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 7,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "anniversary-golden-memories-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-golden-memories",
+    "palette": [
+      "#fbf6e9",
+      "#957345",
+      "#eae2ce"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 2,
+      "gallery": 11,
+      "wishes": 2,
+      "closing": 2
+    }
   }
 }
