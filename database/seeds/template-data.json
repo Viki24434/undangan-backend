@@ -2761,5 +2761,238 @@
     ],
     "prayers": [],
     "videoUrl": ""
+  },
+  "olive-garden-wedding-01": {
+    "image": "/assets/png/olive_garden_wedding/latar.webp",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T09:00:00+07:00",
+    "groom": {
+      "name": "Arga",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Nara",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2026",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Rumah Taman",
+        "address": "Jakarta Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Rumah Taman",
+        "address": "Jakarta Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    }
+  },
+  "blue-porcelain-wedding-01": {
+    "image": "/assets/png/blue_porcelain_wedding/latar.webp",
+    "date": "Minggu, 20 Agustus 2028",
+    "targetDate": "2028-08-20T09:00:00+07:00",
+    "groom": {
+      "name": "Dimas",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Laras",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Ketika cerita dimulai",
+        "description": "Pertemuan sederhana membawa kami pada percakapan dan banyak perjalanan baru."
+      },
+      {
+        "date": "2025",
+        "title": "Saling menemukan rumah",
+        "description": "Kami memilih saling mendukung, berbagi mimpi, dan merawat cinta dalam keseharian."
+      },
+      {
+        "date": "2026",
+        "title": "Satu langkah bersama",
+        "description": "Dengan restu keluarga, kami bersiap memulai perjalanan menuju hari bahagia."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 20 Agustus 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Rumah Taman",
+        "address": "Jakarta Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 20 Agustus 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Rumah Taman",
+        "address": "Jakarta Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan kami. Kehadiran dan doa baikmu membuat hari ini terasa semakin istimewa.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    }
+  },
+  "little-safari-birthday-01": {
+    "title": "Rafi turns 4!",
+    "subtitle": "A LITTLE SAFARI ADVENTURE",
+    "date": "Minggu, 10 September 2028",
+    "targetDate": "2028-09-10T15:00:00+07:00",
+    "monogram": "R / 4",
+    "symbol": "✶",
+    "eyebrow": "LET THE LITTLE ADVENTURE BEGIN",
+    "heading": "Empat tahun, sejuta cerita seru.",
+    "introduction": "Siapkan senyum dan semangat petualanganmu! Yuk, rayakan ulang tahun Rafi bersama para sahabat kecil di pesta safari yang hangat dan menyenangkan.",
+    "honoreeLabel": "Petualang kecil kita",
+    "honoree": "Rafi",
+    "family": "Bersama Ayah, Ibu, keluarga dan sahabat tersayang",
+    "image": "/assets/png/little_safari_birthday/latar.webp",
+    "photos": [
+      "https://images.unsplash.com/photo-1530103862676-de8892b12fa6?w=800&q=85",
+      "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80",
+      "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=600&q=80"
+    ],
+    "events": [
+      {
+        "title": "Happy Birthday Party",
+        "date": "Minggu, 10 September 2028",
+        "time": "15.00-18.00 WIB",
+        "venue": "Taman Cerita",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dress code",
+        "description": "Hijau sage, krem, atau warna bumi favoritmu"
+      },
+      {
+        "title": "Untuk sahabat kecil",
+        "description": "Kenakan pakaian yang nyaman untuk bermain dan berpetualang."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
   }
 }

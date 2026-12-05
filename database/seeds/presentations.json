@@ -860,5 +860,68 @@
       "experience": "platinum",
       "adat": true
     }
+  },
+  "olive-garden-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-olive-garden",
+    "palette": [
+      "#f8f6ec",
+      "#747b45",
+      "#e9ecdb"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 5,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "blue-porcelain-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-blue-porcelain",
+    "palette": [
+      "#f7f8f5",
+      "#52749e",
+      "#e5edf4"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 8,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 3,
+      "closing": 2
+    }
+  },
+  "little-safari-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-little-safari-birthday",
+    "palette": [
+      "#fff8e8",
+      "#94692d",
+      "#edf0dc"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 1,
+      "gallery": 6,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
   }
 }
