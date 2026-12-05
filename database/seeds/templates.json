@@ -494,5 +494,37 @@
     "packageId": "platinum",
     "description": "Rumah bolon, lanskap dataran tinggi, ulos dan ornamen Batak asli dengan cover surat serta galeri sinematik Platinum.",
     "img": "/assets/thumbnails/platinum-batak-01-df9449d53b9c.webp"
+  },
+  {
+    "id": "graduation-academy-01",
+    "name": "Graduation Academy",
+    "category": "Wisuda",
+    "packageId": "silver",
+    "description": "Undangan wisuda navy dan emas dengan laurel, toga, buku, serta kartu korespondensi yang formal.",
+    "img": "/assets/thumbnails/graduation-academy-01-7169d8a94334.webp"
+  },
+  {
+    "id": "grand-opening-atelier-01",
+    "name": "Grand Opening Atelier",
+    "category": "Grand opening",
+    "packageId": "silver",
+    "description": "Pembukaan usaha bergaya editorial ivory dan charcoal, dengan etalase butik, pita, serta detail brass.",
+    "img": "/assets/thumbnails/grand-opening-atelier-01-053246c02f8e.webp"
+  },
+  {
+    "id": "home-sweet-home-01",
+    "name": "Home Sweet Home",
+    "category": "Syukuran rumah",
+    "packageId": "silver",
+    "description": "Syukuran rumah baru bernuansa krem dan sage, dengan rumah mungil, eucalyptus, serta kunci berpita.",
+    "img": "/assets/thumbnails/home-sweet-home-01-7f431d2c0e6e.webp"
+  },
+  {
+    "id": "engagement-bloom-01",
+    "name": "Engagement Bloom",
+    "category": "Lamaran",
+    "packageId": "gold",
+    "description": "Lamaran romantis dusty pink dan ivory, dengan mawar, kotak cincin, bagian pasangan, serta cerita pertemuan.",
+    "img": "/assets/thumbnails/engagement-bloom-01-39dc3e216edd.webp"
   }
 ]

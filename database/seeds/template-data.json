@@ -4132,5 +4132,274 @@
     "banks": [],
     "wishes": [],
     "title": "Daniel & Maria"
+  },
+  "graduation-academy-01": {
+    "title": "Wisuda Alya",
+    "subtitle": "A NEW CHAPTER BEGINS",
+    "date": "Minggu, 16 Juli 2028",
+    "targetDate": "2028-07-16T11:00:00+07:00",
+    "honoree": "Alya Putri",
+    "honoreeLabel": "Lulusan yang berbahagia",
+    "family": "Bersama keluarga dan sahabat tersayang",
+    "monogram": "A",
+    "symbol": "✦",
+    "eyebrow": "MERAYAKAN PERJALANAN DAN PENCAPAIAN",
+    "heading": "Satu pencapaian, banyak mimpi di depan.",
+    "introduction": "Perjalanan panjang terasa lebih berarti karena dukungan orang-orang tersayang. Dengan penuh kebahagiaan, kami mengundangmu untuk merayakan kelulusan Alya dan awal babak yang baru.",
+    "image": "/assets/png/graduation_academy/latar.webp",
+    "photos": [
+      "/assets/png/graduation_academy/hiasan.png",
+      "/assets/png/graduation_academy/bawah.png",
+      "/assets/png/graduation_academy/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Syukuran Kelulusan",
+        "date": "Minggu, 16 Juli 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Academy Garden Hall",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Busana",
+        "description": "Pakaian rapi bernuansa navy, ivory, atau warna netral."
+      },
+      {
+        "title": "Momen bersama",
+        "description": "Jamuan keluarga, berbagi cerita, dan foto bersama."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "grand-opening-atelier-01": {
+    "title": "Atelier Nara",
+    "subtitle": "YOU ARE INVITED TO OUR GRAND OPENING",
+    "date": "Minggu, 13 Agustus 2028",
+    "targetDate": "2028-08-13T10:00:00+07:00",
+    "honoree": "Atelier Nara",
+    "honoreeLabel": "Dengan bangga mempersembahkan",
+    "family": "Salam hangat dari seluruh tim Atelier Nara",
+    "monogram": "A / N",
+    "symbol": "✧",
+    "eyebrow": "A LITTLE BEGINNING, A BIG DREAM",
+    "heading": "Mari menjadi bagian dari awal cerita kami.",
+    "introduction": "Dengan penuh semangat, kami mengundangmu menghadiri pembukaan Atelier Nara. Temukan koleksi pertama kami, kenali ruang baru ini, dan rayakan langkah awal kami bersama.",
+    "image": "/assets/png/grand_opening_atelier/latar.webp",
+    "photos": [
+      "/assets/png/grand_opening_atelier/hiasan.png",
+      "/assets/png/grand_opening_atelier/bawah.png",
+      "/assets/png/grand_opening_atelier/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Grand Opening Atelier Nara",
+        "date": "Minggu, 13 Agustus 2028",
+        "time": "10.00–13.00 WIB",
+        "venue": "Atelier Nara",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Agenda",
+        "description": "Penyambutan, pembukaan simbolis, dan melihat koleksi perdana."
+      },
+      {
+        "title": "Untuk tamu",
+        "description": "Kami menantikan kehadiran serta dukunganmu di hari pembukaan."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "home-sweet-home-01": {
+    "title": "Rumah Baru Kami",
+    "subtitle": "A NEW HOME, A WARM WELCOME",
+    "date": "Minggu, 17 September 2028",
+    "targetDate": "2028-09-17T11:00:00+07:00",
+    "honoree": "Dimas & Laras",
+    "honoreeLabel": "Salam hangat dari",
+    "family": "Keluarga Pratama",
+    "monogram": "D / L",
+    "symbol": "⌂",
+    "eyebrow": "RUMAH TERASA LENGKAP DENGAN KEHADIRANMU",
+    "heading": "Pintu baru, cerita yang hangat.",
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga, tetangga, dan sahabat untuk berkumpul di rumah baru kami. Mari berbagi cerita dan menikmati jamuan sederhana bersama.",
+    "image": "/assets/png/home_sweet_home/latar.webp",
+    "photos": [
+      "/assets/png/home_sweet_home/hiasan.png",
+      "/assets/png/home_sweet_home/bawah.png",
+      "/assets/png/home_sweet_home/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Syukuran Rumah Baru",
+        "date": "Minggu, 17 September 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Kediaman Keluarga Pratama",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Suasana acara",
+        "description": "Silaturahmi dan makan siang santai bersama keluarga serta sahabat."
+      },
+      {
+        "title": "Untuk tamu",
+        "description": "Kehadiran dan doa baikmu adalah hadiah yang paling berarti."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "engagement-bloom-01": {
+    "image": "/assets/png/engagement_bloom/latar.webp",
+    "date": "Minggu, 8 Oktober 2028",
+    "targetDate": "2028-10-08T09:00:00+07:00",
+    "groom": {
+      "name": "Raka",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Nadine",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2025",
+        "title": "Sebuah pertemuan",
+        "description": "Percakapan sederhana membuka jalan untuk saling mengenal."
+      },
+      {
+        "date": "2027",
+        "title": "Menyatukan harapan",
+        "description": "Kami belajar berjalan bersama dan berbagi mimpi untuk masa depan."
+      },
+      {
+        "date": "2028",
+        "title": "Memohon restu keluarga",
+        "description": "Dengan penuh keyakinan, kami mempertemukan keluarga dan melangkah ke acara lamaran."
+      }
+    ],
+    "events": [
+      {
+        "title": "Acara Lamaran",
+        "date": "Minggu, 8 Oktober 2028",
+        "time": "09.00–12.00 WIB",
+        "venue": "Bloom Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "sunlightEnabled": false,
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk hadir dalam acara lamaran kami. Kehadiran dan doa baikmu melengkapi langkah pertama menuju cerita bersama.",
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        },
+        "couple": {
+          "reveal": "left",
+          "duration": 1.2
+        },
+        "story": {
+          "reveal": "right",
+          "duration": 1.2
+        }
+      },
+      "native": {}
+    },
+    "title": "Raka & Nadine",
+    "subtitle": "THE ENGAGEMENT CELEBRATION",
+    "musicEnabled": true
   }
 }

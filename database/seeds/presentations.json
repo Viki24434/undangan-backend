@@ -1236,5 +1236,84 @@
       "experience": "platinum",
       "adat": true
     }
+  },
+  "graduation-academy-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-graduation-academy",
+    "palette": [
+      "#17263f",
+      "#d5b778",
+      "#233753"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 9,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "grand-opening-atelier-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-grand-opening-atelier",
+    "palette": [
+      "#faf6ee",
+      "#8e744f",
+      "#e9e6d8"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 2,
+      "gallery": 8,
+      "wishes": 2,
+      "closing": 2
+    }
+  },
+  "home-sweet-home-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-home-sweet-home",
+    "palette": [
+      "#faf6e9",
+      "#8b7448",
+      "#e7ebd9"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 7,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "engagement-bloom-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-engagement-bloom",
+    "palette": [
+      "#fff6f1",
+      "#a76476",
+      "#f0dfe0"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 2,
+      "story": 3,
+      "countdown": 3,
+      "gallery": 11,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
   }
 }
