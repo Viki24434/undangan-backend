@@ -923,5 +923,47 @@
       "intro": 2,
       "closing": 3
     }
+  },
+  "platinum-sakura-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-sakura",
+    "palette": [
+      "#fff7f4",
+      "#a76373",
+      "#f2e2df"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-emerald-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-emerald",
+    "palette": [
+      "#102e29",
+      "#d5b77d",
+      "#1c4037"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
   }
 }

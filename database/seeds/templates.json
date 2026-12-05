@@ -374,5 +374,21 @@
     "description": "Petualangan safari dengan jerapah, gajah, dan dedaunan hijau pastel.",
     "img": "/assets/thumbnails/little-safari-birthday-01-5d34dc62bbb1.webp",
     "packageId": "silver"
+  },
+  {
+    "id": "platinum-sakura-01",
+    "name": "Sakura Hanami Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Taman sakura pink lembut, paviliun Jepang, cover surat, lanskap berlapis, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-sakura-01-57b67b219062.webp"
+  },
+  {
+    "id": "platinum-emerald-01",
+    "name": "Emerald Conservatory Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah kaca emerald dengan detail emas, anggrek putih, cover surat, lanskap taman, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-emerald-01-ad479c62ec84.webp"
   }
 ]
