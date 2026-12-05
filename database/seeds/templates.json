@@ -558,5 +558,45 @@
     "packageId": "silver",
     "description": "Anniversary champagne dan emas dengan mawar ivory, bingkai kenangan, lilin, serta ornamen cincin.",
     "img": "/assets/thumbnails/anniversary-golden-memories-01-ca735804b1d0.webp"
+  },
+  {
+    "id": "ramadan-iftar-01",
+    "name": "Ramadan Iftar",
+    "category": "Buka puasa",
+    "packageId": "silver",
+    "description": "Buka puasa bernuansa plum dan emas, dengan lentera, bulan sabit, kurma, dan detail arabesque.",
+    "img": "/assets/thumbnails/ramadan-iftar-01-ce0ed92b7c15.webp"
+  },
+  {
+    "id": "halal-bihalal-01",
+    "name": "Halal Bihalal",
+    "category": "Halal bihalal",
+    "packageId": "silver",
+    "description": "Silaturahmi Idulfitri ivory dan emerald dengan ketupat, melati, pita palem, dan jamuan keluarga.",
+    "img": "/assets/thumbnails/halal-bihalal-01-0577dfac33f1.webp"
+  },
+  {
+    "id": "reunion-journal-01",
+    "name": "Reunion Journal",
+    "category": "Reuni",
+    "packageId": "silver",
+    "description": "Reuni bernuansa jurnal krem dan burgundy, dengan kamera vintage, album kulit, serta pita kenangan.",
+    "img": "/assets/thumbnails/reunion-journal-01-37b85bae8451.webp"
+  },
+  {
+    "id": "retirement-tribute-01",
+    "name": "Retirement Tribute",
+    "category": "Purna tugas",
+    "packageId": "silver",
+    "description": "Apresiasi purna tugas slate blue dan bronze, dengan laurel, pena, buku, serta jam klasik.",
+    "img": "/assets/thumbnails/retirement-tribute-01-24e211263ddc.webp"
+  },
+  {
+    "id": "corporate-gala-01",
+    "name": "Corporate Gala",
+    "category": "Acara perusahaan",
+    "packageId": "silver",
+    "description": "Malam gala charcoal dan champagne gold dengan kolom Art Deco, anggrek ivory, serta detail geometris.",
+    "img": "/assets/thumbnails/corporate-gala-01-afa4d6565843.webp"
   }
 ]

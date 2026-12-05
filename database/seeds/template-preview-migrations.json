@@ -69,7 +69,12 @@
     "dino-explorer-birthday-01": "/assets/png/dino_explorer_birthday/latar.webp",
     "space-adventure-birthday-01": "/assets/png/space_adventure_birthday/latar.webp",
     "princess-castle-birthday-01": "/assets/png/princess_castle_birthday/latar.webp",
-    "anniversary-golden-memories-01": "/assets/png/anniversary_golden_memories/latar.webp"
+    "anniversary-golden-memories-01": "/assets/png/anniversary_golden_memories/latar.webp",
+    "ramadan-iftar-01": "/assets/png/ramadan_iftar/latar.webp",
+    "halal-bihalal-01": "/assets/png/halal_bihalal/latar.webp",
+    "reunion-journal-01": "/assets/png/reunion_journal/latar.webp",
+    "retirement-tribute-01": "/assets/png/retirement_tribute/latar.webp",
+    "corporate-gala-01": "/assets/png/corporate_gala/latar.webp"
   },
   "photos": {
     "https://images.unsplash.com/photo-1530103862676-de8892b12fa6": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3",

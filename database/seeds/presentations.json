@@ -1391,5 +1391,100 @@
       "wishes": 2,
       "closing": 2
     }
+  },
+  "ramadan-iftar-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-ramadan-iftar",
+    "palette": [
+      "#37233d",
+      "#dfba79",
+      "#50334e"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 8,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "halal-bihalal-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-halal-bihalal",
+    "palette": [
+      "#f6f5e9",
+      "#8b7446",
+      "#e2ebda"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "intro": 1,
+      "countdown": 2,
+      "gallery": 7,
+      "wishes": 1,
+      "closing": 3
+    }
+  },
+  "reunion-journal-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-reunion-journal",
+    "palette": [
+      "#fbf3e6",
+      "#945445",
+      "#efe0cd"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 11,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "retirement-tribute-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-retirement-tribute",
+    "palette": [
+      "#f1f4f6",
+      "#947249",
+      "#dfe7ec"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 9,
+      "wishes": 2,
+      "closing": 2
+    }
+  },
+  "corporate-gala-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-corporate-gala",
+    "palette": [
+      "#202222",
+      "#d4b47a",
+      "#343936"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 4,
+      "gallery": 10,
+      "wishes": 3,
+      "closing": 2
+    }
   }
 }

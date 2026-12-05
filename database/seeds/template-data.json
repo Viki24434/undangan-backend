@@ -4649,5 +4649,336 @@
       },
       "native": {}
     }
+  },
+  "ramadan-iftar-01": {
+    "title": "Berbagi di Ramadan",
+    "subtitle": "AN EVENING OF GRATITUDE & TOGETHERNESS",
+    "date": "Sabtu, 12 Februari 2028",
+    "targetDate": "2028-02-12T17:00:00+07:00",
+    "honoree": "Keluarga Pratama",
+    "honoreeLabel": "Salam hangat dari",
+    "family": "Mengundang keluarga dan sahabat untuk berbuka bersama",
+    "monogram": "R",
+    "symbol": "☾",
+    "eyebrow": "MENGHANGATKAN SILATURAHMI DI BULAN RAMADAN",
+    "heading": "Satu meja, banyak cerita dan doa.",
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk berbuka puasa bersama. Mari mengisi sore dengan silaturahmi, berbagi cerita, dan menikmati kebersamaan dalam suasana yang hangat.",
+    "image": "/assets/png/ramadan_iftar/latar.webp",
+    "photos": [
+      "/assets/png/ramadan_iftar/hiasan.png",
+      "/assets/png/ramadan_iftar/bawah.png",
+      "/assets/png/ramadan_iftar/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Silaturahmi & Buka Puasa Bersama",
+        "date": "Sabtu, 12 Februari 2028",
+        "time": "17.00 WIB–selesai, berbuka mengikuti waktu Magrib",
+        "venue": "Rumah Keluarga Pratama",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Waktu berbuka",
+        "description": "Berbuka bersama menyesuaikan waktu Magrib setempat."
+      },
+      {
+        "title": "Busana",
+        "description": "Pakaian rapi dan nyaman untuk silaturahmi serta beribadah."
+      }
+    ],
+    "agenda": [
+      {
+        "time": "17.00",
+        "title": "Penyambutan dan silaturahmi",
+        "description": "Berkumpul bersama keluarga dan sahabat."
+      },
+      {
+        "time": "Magrib",
+        "title": "Berbuka puasa bersama",
+        "description": "Mengikuti waktu Magrib setempat."
+      },
+      {
+        "time": "Setelah Magrib",
+        "title": "Jamuan keluarga",
+        "description": "Menikmati makan malam dan kebersamaan."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "halal-bihalal-01": {
+    "title": "Merajut Silaturahmi",
+    "subtitle": "A WARM GATHERING OF HEARTS",
+    "date": "Minggu, 12 Maret 2028",
+    "targetDate": "2028-03-12T10:00:00+07:00",
+    "honoree": "Keluarga Besar Rahman",
+    "honoreeLabel": "Salam hangat dari",
+    "family": "Bersama keluarga, kerabat, dan sahabat tersayang",
+    "monogram": "H / B",
+    "symbol": "✧",
+    "eyebrow": "SALING MEMAAFKAN, MENGERATKAN KEBERSAMAAN",
+    "heading": "Kembali dekat, saling menghangatkan.",
+    "introduction": "Dengan penuh kebahagiaan, kami mengundang keluarga dan sahabat untuk berkumpul dalam acara halal bihalal. Mari mempererat silaturahmi, saling memaafkan, dan berbagi kebahagiaan bersama.",
+    "image": "/assets/png/halal_bihalal/latar.webp",
+    "photos": [
+      "/assets/png/halal_bihalal/hiasan.png",
+      "/assets/png/halal_bihalal/bawah.png",
+      "/assets/png/halal_bihalal/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Halal Bihalal Keluarga Besar Rahman",
+        "date": "Minggu, 12 Maret 2028",
+        "time": "10.00–13.00 WIB",
+        "venue": "Taman Silaturahmi",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Suasana acara",
+        "description": "Silaturahmi, saling memaafkan, dan makan siang keluarga."
+      },
+      {
+        "title": "Busana",
+        "description": "Ivory, hijau, atau pakaian rapi pilihanmu."
+      }
+    ],
+    "agenda": [],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "reunion-journal-01": {
+    "title": "Kembali Bercerita",
+    "subtitle": "A REUNION TO REMEMBER",
+    "date": "Minggu, 18 Juni 2028",
+    "targetDate": "2028-06-18T11:00:00+07:00",
+    "honoree": "Alumni Angkatan 2008",
+    "honoreeLabel": "Temu kangen bersama",
+    "family": "Bersama keluarga besar alumni dan sahabat",
+    "monogram": "R / J",
+    "symbol": "✦",
+    "eyebrow": "MENYAMBUNG CERITA, MERAWAT PERSAHABATAN",
+    "heading": "Waktu berlalu, cerita kita tetap hangat.",
+    "introduction": "Ada banyak cerita yang ingin kembali kita bagi. Kami mengundang teman-teman alumni untuk bertemu, mengenang perjalanan bersama, dan menciptakan kenangan baru dalam acara reuni yang hangat.",
+    "image": "/assets/png/reunion_journal/latar.webp",
+    "photos": [
+      "/assets/png/reunion_journal/hiasan.png",
+      "/assets/png/reunion_journal/bawah.png",
+      "/assets/png/reunion_journal/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Temu Alumni Angkatan 2008",
+        "date": "Minggu, 18 Juni 2028",
+        "time": "11.00–15.00 WIB",
+        "venue": "Aula Kenangan",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Bawa cerita terbaikmu",
+        "description": "Bagikan kenangan masa sekolah dan kabar perjalananmu sekarang."
+      },
+      {
+        "title": "Busana",
+        "description": "Smart casual yang rapi dan nyaman untuk bercengkerama."
+      }
+    ],
+    "agenda": [],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "retirement-tribute-01": {
+    "title": "Terima Kasih, Irwan",
+    "subtitle": "HONORING A JOURNEY OF DEDICATION",
+    "date": "Minggu, 10 September 2028",
+    "targetDate": "2028-09-10T11:00:00+07:00",
+    "honoree": "Bapak Irwan Prasetyo",
+    "honoreeLabel": "Persembahan apresiasi untuk",
+    "family": "Dengan apresiasi dari seluruh rekan kerja dan keluarga",
+    "monogram": "I / P",
+    "symbol": "✧",
+    "eyebrow": "MENGHARGAI PENGABDIAN, MENYAMBUT BABAK BARU",
+    "heading": "Jejak pengabdian yang selalu berarti.",
+    "introduction": "Dengan penuh hormat dan rasa terima kasih, kami mengundang keluarga serta rekan kerja untuk merayakan masa purna tugas Bapak Irwan Prasetyo. Mari berbagi apresiasi dan harapan baik untuk perjalanan berikutnya.",
+    "image": "/assets/png/retirement_tribute/latar.webp",
+    "photos": [
+      "/assets/png/retirement_tribute/hiasan.png",
+      "/assets/png/retirement_tribute/bawah.png",
+      "/assets/png/retirement_tribute/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Apresiasi Purna Tugas Irwan Prasetyo",
+        "date": "Minggu, 10 September 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Tribute Hall",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Suasana acara",
+        "description": "Sambutan, berbagi kenangan, persembahan apresiasi, dan jamuan bersama."
+      },
+      {
+        "title": "Busana",
+        "description": "Pakaian formal atau batik yang rapi."
+      }
+    ],
+    "agenda": [],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "corporate-gala-01": {
+    "title": "Nusa Gala Night",
+    "subtitle": "AN EVENING OF EXCELLENCE",
+    "date": "Sabtu, 18 November 2028",
+    "targetDate": "2028-11-18T18:00:00+07:00",
+    "honoree": "Nusa Collective",
+    "honoreeLabel": "Dengan bangga mempersembahkan",
+    "family": "Mengundang seluruh rekan, mitra, dan tamu kehormatan",
+    "monogram": "N / G",
+    "symbol": "✦",
+    "eyebrow": "MERAYAKAN PENCAPAIAN, MENGUATKAN KOLABORASI",
+    "heading": "Satu malam untuk pencapaian bersama.",
+    "introduction": "Dengan penuh kebanggaan, kami mengundang rekan dan mitra untuk menghadiri Nusa Gala Night. Mari merayakan pencapaian bersama, membangun koneksi, dan menikmati malam apresiasi yang berkesan.",
+    "image": "/assets/png/corporate_gala/latar.webp",
+    "photos": [
+      "/assets/png/corporate_gala/hiasan.png",
+      "/assets/png/corporate_gala/bawah.png",
+      "/assets/png/corporate_gala/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Nusa Gala Night",
+        "date": "Sabtu, 18 November 2028",
+        "time": "18.00–21.00 WIB",
+        "venue": "The Grand Ballroom",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dress code",
+        "description": "Formal evening atau busana formal yang rapi."
+      },
+      {
+        "title": "Agenda malam",
+        "description": "Penyambutan, apresiasi pencapaian, jamuan, dan networking."
+      }
+    ],
+    "agenda": [],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
   }
 }
