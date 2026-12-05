@@ -3701,5 +3701,253 @@
         "source": ""
       }
     ]
+  },
+  "crescent-garden-khitan-01": {
+    "title": "Khitan Faris",
+    "subtitle": "SYUKURAN KHITAN",
+    "date": "Minggu, 9 Juli 2028",
+    "targetDate": "2028-07-09T10:00:00+07:00",
+    "monogram": "F",
+    "symbol": "☾",
+    "eyebrow": "BISMILLAH, DENGAN PENUH SYUKUR",
+    "heading": "Langkah baru, doa yang selalu menyertai.",
+    "introduction": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk hadir dalam syukuran khitan putra kami. Kehadiran dan doa baik menjadi kebahagiaan bagi keluarga.",
+    "honoreeLabel": "Putra tercinta",
+    "honoree": "Faris Alfarizi",
+    "family": "Putra dari Hendra Wijaya & Sari Lestari",
+    "image": "/assets/png/crescent_garden_khitan/latar.webp",
+    "photos": [
+      "/assets/png/crescent_garden_khitan/hiasan.png",
+      "/assets/png/crescent_garden_khitan/bawah.png",
+      "/assets/png/crescent_garden_khitan/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Syukuran Khitan",
+        "date": "Minggu, 9 Juli 2028",
+        "time": "10.00–13.00 WIB",
+        "venue": "Taman Keluarga",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Doa keluarga",
+        "description": "Semoga tumbuh sehat, berakhlak baik, dan penuh semangat."
+      },
+      {
+        "title": "Busana",
+        "description": "Pakaian rapi dan nyaman, warna sage atau ivory jika berkenan."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "candy-carnival-birthday-01": {
+    "title": "Mika turns 5!",
+    "subtitle": "HAPPY BIRTHDAY, LITTLE STAR",
+    "date": "Minggu, 18 Juni 2028",
+    "targetDate": "2028-06-18T15:00:00+07:00",
+    "monogram": "M / 5",
+    "symbol": "✦",
+    "eyebrow": "LET THE HAPPY LITTLE PARTY BEGIN",
+    "heading": "Lima tahun penuh tawa dan kejutan.",
+    "introduction": "Yuk, rayakan ulang tahun Mika! Ada kue, permainan, dan momen seru yang ingin kami bagikan bersama keluarga serta teman-teman tersayang.",
+    "honoreeLabel": "Bintang hari ini",
+    "honoree": "Mika",
+    "family": "Bersama Ayah, Ibu, dan sahabat kecil tersayang",
+    "image": "/assets/png/candy_carnival_birthday/latar.webp",
+    "photos": [
+      "/assets/png/candy_carnival_birthday/hiasan.png",
+      "/assets/png/candy_carnival_birthday/bawah.png",
+      "/assets/png/candy_carnival_birthday/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Birthday Carnival",
+        "date": "Minggu, 18 Juni 2028",
+        "time": "15.00–18.00 WIB",
+        "venue": "Taman Pelangi",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dress code",
+        "description": "Warna pastel favoritmu dan sepatu yang nyaman untuk bermain."
+      },
+      {
+        "title": "Untuk sahabat kecil",
+        "description": "Datang bersama pendamping dan bawa senyum terbaikmu!"
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "crimson-lantern-imlek-01": {
+    "title": "Imlek Bersama",
+    "subtitle": "A SEASON OF JOY & TOGETHERNESS",
+    "date": "Sabtu, 12 Februari 2028",
+    "targetDate": "2028-02-12T18:00:00+07:00",
+    "monogram": "T",
+    "symbol": "✧",
+    "eyebrow": "KEHANGATAN KELUARGA, HARAPAN YANG BARU",
+    "heading": "Merayakan kebersamaan dan harapan baik.",
+    "introduction": "Dengan penuh sukacita, kami mengundang keluarga dan sahabat untuk berkumpul dalam perayaan Imlek. Mari berbagi cerita, menikmati hidangan, dan menyambut hari-hari baru dengan harapan baik.",
+    "honoreeLabel": "Salam hangat dari",
+    "honoree": "Keluarga Tan",
+    "family": "Mengundang keluarga dan sahabat untuk berkumpul bersama",
+    "image": "/assets/png/crimson_lantern_imlek/latar.webp",
+    "photos": [
+      "/assets/png/crimson_lantern_imlek/hiasan.png",
+      "/assets/png/crimson_lantern_imlek/bawah.png",
+      "/assets/png/crimson_lantern_imlek/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Jamuan Keluarga Imlek",
+        "date": "Sabtu, 12 Februari 2028",
+        "time": "18.00–21.00 WIB",
+        "venue": "Rumah Keluarga Tan",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Busana",
+        "description": "Merah, emas, atau pakaian rapi pilihanmu."
+      },
+      {
+        "title": "Kebersamaan",
+        "description": "Nikmati jamuan keluarga dan sesi foto bersama."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
+  },
+  "cloud-bear-aqiqah-01": {
+    "title": "Aqiqah Rayyan",
+    "subtitle": "A LITTLE BLESSING, A LOT OF LOVE",
+    "date": "Minggu, 6 Agustus 2028",
+    "targetDate": "2028-08-06T10:00:00+07:00",
+    "monogram": "R",
+    "symbol": "☁",
+    "eyebrow": "ALHAMDULILLAH ATAS ANUGERAH TERINDAH",
+    "heading": "Anugerah kecil, kasih yang tak terhingga.",
+    "introduction": "Dengan rasa syukur atas kelahiran putra kami, kami mengundang keluarga dan sahabat untuk hadir dalam acara aqiqah. Mari berbagi kebahagiaan dan memanjatkan doa terbaik untuk buah hati kami.",
+    "honoreeLabel": "Putra tercinta",
+    "honoree": "Rayyan Azzam",
+    "family": "Putra dari Fajar Pratama & Nisa Rahma",
+    "image": "/assets/png/cloud_bear_aqiqah/latar.webp",
+    "photos": [
+      "/assets/png/cloud_bear_aqiqah/hiasan.png",
+      "/assets/png/cloud_bear_aqiqah/bawah.png",
+      "/assets/png/cloud_bear_aqiqah/samping.png"
+    ],
+    "events": [
+      {
+        "title": "Syukuran Aqiqah",
+        "date": "Minggu, 6 Agustus 2028",
+        "time": "10.00–13.00 WIB",
+        "venue": "Rumah Keluarga Pratama",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Doa terbaik",
+        "description": "Semoga tumbuh sehat, penuh kasih, dan menjadi anak yang membawa kebaikan."
+      },
+      {
+        "title": "Suasana acara",
+        "description": "Doa bersama, silaturahmi, dan makan siang keluarga."
+      }
+    ],
+    "wishes": [],
+    "banks": [],
+    "musicEnabled": true,
+    "sunlightEnabled": false,
+    "design": {
+      "version": 1,
+      "sections": {
+        "intro": {
+          "reveal": "fade",
+          "duration": 1.1
+        },
+        "events": {
+          "reveal": "zoom",
+          "duration": 1.2
+        },
+        "gallery": {
+          "reveal": "rise",
+          "duration": 1.1
+        }
+      },
+      "native": {}
+    }
   }
 }

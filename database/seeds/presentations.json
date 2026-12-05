@@ -1094,5 +1094,81 @@
       "wishes": 2,
       "experience": "platinum"
     }
+  },
+  "crescent-garden-khitan-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-crescent-khitan",
+    "palette": [
+      "#f4f6ec",
+      "#8a7144",
+      "#e4ead9"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 2,
+      "gallery": 6,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "candy-carnival-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-candy-birthday",
+    "palette": [
+      "#fff5ee",
+      "#a65c7c",
+      "#f3e2ec"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "intro": 1,
+      "countdown": 4,
+      "gallery": 7,
+      "wishes": 1,
+      "closing": 3
+    }
+  },
+  "crimson-lantern-imlek-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-crimson-imlek",
+    "palette": [
+      "#681e29",
+      "#e5c17e",
+      "#802d37"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 9,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "cloud-bear-aqiqah-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-cloud-aqiqah",
+    "palette": [
+      "#f5f7fa",
+      "#6c85a1",
+      "#e3ebf2"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 8,
+      "wishes": 2,
+      "closing": 3
+    }
   }
 }

@@ -438,5 +438,37 @@
     "packageId": "platinum",
     "description": "Paviliun oasis ivory, palem, bukit pasir, dan bunga champagne dengan cover surat serta lanskap sinematik Platinum.",
     "img": "/assets/thumbnails/platinum-oasis-01-caa2aead857d.webp"
+  },
+  {
+    "id": "crescent-garden-khitan-01",
+    "name": "Crescent Garden Khitan",
+    "category": "Khitanan",
+    "packageId": "silver",
+    "description": "Syukuran khitan bernuansa sage dan ivory, dengan lentera, bulan sabit, serta ornamen arabesque emas.",
+    "img": "/assets/thumbnails/crescent-garden-khitan-01-3f789e421750.webp"
+  },
+  {
+    "id": "candy-carnival-birthday-01",
+    "name": "Candy Carnival Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pesta ulang tahun pastel dengan balon, kue, komidi putar, dan balon udara bergaya ilustrasi clay.",
+    "img": "/assets/thumbnails/candy-carnival-birthday-01-29463afb5400.webp"
+  },
+  {
+    "id": "crimson-lantern-imlek-01",
+    "name": "Crimson Lantern Imlek",
+    "category": "Imlek",
+    "packageId": "silver",
+    "description": "Jamuan keluarga Imlek dengan lentera merah, bunga plum ivory, peony, serta detail emas yang hangat.",
+    "img": "/assets/thumbnails/crimson-lantern-imlek-01-4de646ebd345.webp"
+  },
+  {
+    "id": "cloud-bear-aqiqah-01",
+    "name": "Cloud Bear Aqiqah",
+    "category": "Aqiqah",
+    "packageId": "silver",
+    "description": "Aqiqah lembut bernuansa powder blue dan ivory, dengan boneka beruang, awan, pita, serta bintang emas.",
+    "img": "/assets/thumbnails/cloud-bear-aqiqah-01-17d513e4318a.webp"
   }
 ]
