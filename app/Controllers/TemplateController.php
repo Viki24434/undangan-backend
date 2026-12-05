@@ -30,6 +30,12 @@ final class TemplateController
             'img' => $row['image'],
             'rendererId' => $row['renderer_id'] ?: $row['id'],
             'isCustom' => (bool) $row['is_custom'],
+            'createdAt' => $row['created_at']
+                ? str_replace(' ', 'T', $row['created_at']) . 'Z'
+                : null,
+            'catalogOrder' => $row['catalog_order'] === null
+                ? null
+                : (int) $row['catalog_order'],
             'presentation' => $presentation,
             'palette' => $presentation->palette ?? [],
         ];

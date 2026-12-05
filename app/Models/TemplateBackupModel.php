@@ -87,7 +87,7 @@ final class TemplateBackupModel extends Model
                     $result['updated']++;
                 } else {
                     $this->db->run(
-                        'INSERT INTO templates (name, category, description, image, data, package_id, renderer_id, is_custom, id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+                        'INSERT INTO templates (name, category, description, image, data, package_id, renderer_id, is_custom, id, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, UTC_TIMESTAMP(6))',
                         $values,
                     );
                     $result['created']++;

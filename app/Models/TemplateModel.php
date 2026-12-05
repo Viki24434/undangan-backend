@@ -17,7 +17,7 @@ final class TemplateModel extends Model
     public function list(?string $category): array
     {
         $fields =
-            "id, name, category, description, image, package_id, renderer_id, is_custom, JSON_OBJECT('background', JSON_UNQUOTE(JSON_EXTRACT(data, '$.theme.background')), 'accent', JSON_UNQUOTE(JSON_EXTRACT(data, '$.theme.accent'))) AS theme, JSON_EXTRACT(data, '$.presentation') AS presentation";
+            "id, name, category, description, image, package_id, renderer_id, is_custom, created_at, catalog_order, JSON_OBJECT('background', JSON_UNQUOTE(JSON_EXTRACT(data, '$.theme.background')), 'accent', JSON_UNQUOTE(JSON_EXTRACT(data, '$.theme.accent'))) AS theme, JSON_EXTRACT(data, '$.presentation') AS presentation";
         return $category
             ? $this->db->all(
                 "SELECT {$fields} FROM templates WHERE category=? ORDER BY name",
@@ -79,7 +79,7 @@ final class TemplateModel extends Model
     public function create(object $template): void
     {
         $this->db->run(
-            'INSERT INTO templates (id, name, category, description, image, data, package_id, renderer_id, is_custom) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1)',
+            'INSERT INTO templates (id, name, category, description, image, data, package_id, renderer_id, is_custom, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, UTC_TIMESTAMP(6))',
             [
                 $template->id,
                 $template->name,

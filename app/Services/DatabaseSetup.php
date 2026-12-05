@@ -41,6 +41,8 @@ final class DatabaseSetup
                     ['templates', 'renderer_id', 'VARCHAR(80) NULL'],
                     ['templates', 'is_custom', 'TINYINT(1) NOT NULL DEFAULT 0'],
                     ['templates', 'revision', 'INT UNSIGNED NOT NULL DEFAULT 0'],
+                    ['templates', 'created_at', 'DATETIME(6) NULL'],
+                    ['templates', 'catalog_order', 'INT UNSIGNED NULL'],
                     [
                         'wishes',
                         'guest_key',
@@ -90,14 +92,14 @@ final class DatabaseSetup
                     $config['root'] . '/database/seeds/presentations.json',
                 ),
             );
-            foreach ($templates as $template) {
+            foreach ($templates as $index => $template) {
                 $data = $defaults->{$template->id} ?? new \stdClass();
                 $data->presentation ??= $presentations->{$template->id};
                 $data->agenda ??= [];
                 $data->videoUrl ??= '';
                 $data->prayers ??= [];
                 $db->run(
-                    'INSERT IGNORE INTO templates (id, name, category, description, image, data, package_id) VALUES (?, ?, ?, ?, ?, ?, ?)',
+                    'INSERT IGNORE INTO templates (id, name, category, description, image, data, package_id, created_at, catalog_order) VALUES (?, ?, ?, ?, ?, ?, ?, UTC_TIMESTAMP(6), ?)',
                     [
                         $template->id,
                         $template->name,
@@ -106,7 +108,12 @@ final class DatabaseSetup
                         $template->img,
                         Json::encode($data),
                         $template->packageId,
+                        $index,
                     ],
+                );
+                $db->run(
+                    'UPDATE templates SET catalog_order=? WHERE id=? AND catalog_order IS NULL',
+                    [$index, $template->id],
                 );
                 $db->run(
                     'UPDATE templates SET data=COALESCE(data, ?), package_id=COALESCE(package_id, ?), revision=revision+1 WHERE id=? AND (data IS NULL OR package_id IS NULL)',

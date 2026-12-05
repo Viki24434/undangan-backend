@@ -36,7 +36,9 @@ CREATE TABLE IF NOT EXISTS templates (
     package_id ENUM('silver','gold','platinum','exclusive') NULL,
     renderer_id VARCHAR(80) NULL,
     is_custom TINYINT(1) NOT NULL DEFAULT 0,
-    revision INT UNSIGNED NOT NULL DEFAULT 0
+    revision INT UNSIGNED NOT NULL DEFAULT 0,
+    created_at DATETIME(6) NULL,
+    catalog_order INT UNSIGNED NULL
 ) ENGINE=InnoDB;
 
 CREATE TABLE IF NOT EXISTS template_revisions (
