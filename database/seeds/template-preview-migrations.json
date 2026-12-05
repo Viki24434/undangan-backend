@@ -94,7 +94,12 @@
     "crimson-peony-wedding-01": "/assets/png/crimson_peony/latar.webp",
     "sage-camellia-wedding-01": "/assets/png/sage_camellia/latar.webp",
     "platinum-moonlit-01": "/assets/png/moonlit_conservatory/latar.webp",
-    "platinum-azure-01": "/assets/png/azure_cliff_estate/latar.webp"
+    "platinum-azure-01": "/assets/png/azure_cliff_estate/latar.webp",
+    "ivory-tulip-wedding-01": "/assets/png/ivory_tulip/latar.webp",
+    "dusty-blue-delphinium-wedding-01": "/assets/png/dusty_blue_delphinium/latar.webp",
+    "copper-zinnia-wedding-01": "/assets/png/copper_zinnia/latar.webp",
+    "platinum-bamboo-01": "/assets/png/bamboo_serenity/latar.webp",
+    "platinum-marigold-01": "/assets/png/marigold_courtyard/latar.webp"
   },
   "photos": {
     "https://images.unsplash.com/photo-1530103862676-de8892b12fa6": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3",

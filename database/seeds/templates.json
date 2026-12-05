@@ -758,5 +758,45 @@
     "packageId": "platinum",
     "description": "Vila ivory tepi laut, pohon olive, bougainvillea putih, tebing Mediterania, dan lanskap Platinum berlapis.",
     "img": "/assets/thumbnails/platinum-azure-01-36bad774feab.webp"
+  },
+  {
+    "id": "ivory-tulip-wedding-01",
+    "name": "Ivory Tulip Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Tulip ivory, daun pistachio, porselen putih, dan nuansa kertas champagne yang lembut.",
+    "img": "/assets/thumbnails/ivory-tulip-wedding-01-d3e6d7575db8.webp"
+  },
+  {
+    "id": "dusty-blue-delphinium-wedding-01",
+    "name": "Dusty Blue Delphinium Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Delphinium dusty blue, mawar ivory, vas porselen biru, dan galeri editorial bernuansa powder blue.",
+    "img": "/assets/thumbnails/dusty-blue-delphinium-wedding-01-eca97f05c41c.webp"
+  },
+  {
+    "id": "copper-zinnia-wedding-01",
+    "name": "Copper Zinnia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Zinnia copper dan ivory, vas tembaga, aksen bronze, serta galeri spotlight dengan latar cocoa.",
+    "img": "/assets/thumbnails/copper-zinnia-wedding-01-8f8d52609a37.webp"
+  },
+  {
+    "id": "platinum-bamboo-01",
+    "name": "Bamboo Serenity Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun ivory beratap lengkung, rumpun bambu, anggrek putih, bukit jade berkabut, dan pengalaman Platinum.",
+    "img": "/assets/thumbnails/platinum-bamboo-01-ec26ac02e6d6.webp"
+  },
+  {
+    "id": "platinum-marigold-01",
+    "name": "Marigold Courtyard Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun sandstone ivory, marigold saffron, pohon delima, bukit pasir berlapis, dan langit senja Platinum.",
+    "img": "/assets/thumbnails/platinum-marigold-01-306cdaab7fdc.webp"
   }
 ]
