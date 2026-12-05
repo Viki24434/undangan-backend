@@ -1031,5 +1031,68 @@
       "intro": 1,
       "closing": 1
     }
+  },
+  "platinum-celeste-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-celeste",
+    "palette": [
+      "#f2f6fb",
+      "#8e7451",
+      "#dfe8f2"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-ruby-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-ruby",
+    "palette": [
+      "#2c1422",
+      "#dbb777",
+      "#462533"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-oasis-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-oasis",
+    "palette": [
+      "#fcf5e8",
+      "#9a7950",
+      "#eae0cb"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 2,
+      "story": 3,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
   }
 }

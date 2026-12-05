@@ -414,5 +414,29 @@
     "packageId": "gold",
     "description": "Hibiscus coral, kamboja ivory, dan daun tropis dengan nuansa teal segar, frame oval, serta galeri polaroid.",
     "img": "/assets/thumbnails/tropical-hibiscus-wedding-01-4f040736c197.webp"
+  },
+  {
+    "id": "platinum-celeste-01",
+    "name": "Celeste Chateau Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Kastel Prancis, hydrangea biru, mawar ivory, dan langit pagi dengan cover surat serta lanskap sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-celeste-01-cbfd2f400199.webp"
+  },
+  {
+    "id": "platinum-ruby-01",
+    "name": "Ruby Palace Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Istana berkubah emas, dahlia merah delima, dan senja burgundy dengan cover surat serta galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-ruby-01-6ce7324647fd.webp"
+  },
+  {
+    "id": "platinum-oasis-01",
+    "name": "Pearl Oasis Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun oasis ivory, palem, bukit pasir, dan bunga champagne dengan cover surat serta lanskap sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-oasis-01-caa2aead857d.webp"
   }
 ]

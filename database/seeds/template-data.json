@@ -3437,5 +3437,269 @@
       "native": {}
     },
     "musicEnabled": true
+  },
+  "platinum-celeste-01": {
+    "image": "/assets/png/celeste_chateau/latar.webp",
+    "date": "Sabtu, 26 Februari 2028",
+    "targetDate": "2028-02-26T09:00:00+07:00",
+    "groom": {
+      "name": "Julian",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Aurelia",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Saat cerita bermula",
+        "description": "Sebuah pertemuan sederhana berubah menjadi percakapan yang selalu ingin kami lanjutkan."
+      },
+      {
+        "date": "2026",
+        "title": "Memilih untuk sejalan",
+        "description": "Dalam banyak perjalanan dan hal kecil sehari-hari, kami menemukan rumah pada satu sama lain."
+      },
+      {
+        "date": "2028",
+        "title": "Bab yang baru",
+        "description": "Kini kami melangkah bersama, membawa cinta dan doa orang-orang tersayang ke dalam cerita berikutnya."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "09.00 - 10.30 WIB",
+        "venue": "Celeste Garden Chateau",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "18.00 - 21.00 WIB",
+        "venue": "Celeste Garden Chateau",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Julian & Aurelia",
+    "musicEnabled": true,
+    "musicUrl": "",
+    "agenda": [
+      {
+        "time": "08.30",
+        "title": "Penyambutan keluarga",
+        "description": "Bersiap untuk prosesi bersama keluarga terdekat."
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah",
+        "description": "Mengikat janji untuk perjalanan seumur hidup."
+      },
+      {
+        "time": "18.00",
+        "title": "Resepsi dan makan malam",
+        "description": "Merayakan kebahagiaan bersama tamu undangan."
+      }
+    ],
+    "prayers": [
+      {
+        "title": "Doa untuk perjalanan kami",
+        "text": "Semoga rumah yang kami bangun selalu dipenuhi kasih, kesabaran, dan rasa syukur.",
+        "arabic": "",
+        "source": ""
+      }
+    ]
+  },
+  "platinum-ruby-01": {
+    "image": "/assets/png/ruby_palace/latar.webp",
+    "date": "Sabtu, 26 Februari 2028",
+    "targetDate": "2028-02-26T09:00:00+07:00",
+    "groom": {
+      "name": "Arsen",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Naura",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Saat cerita bermula",
+        "description": "Sebuah pertemuan sederhana berubah menjadi percakapan yang selalu ingin kami lanjutkan."
+      },
+      {
+        "date": "2026",
+        "title": "Memilih untuk sejalan",
+        "description": "Dalam banyak perjalanan dan hal kecil sehari-hari, kami menemukan rumah pada satu sama lain."
+      },
+      {
+        "date": "2028",
+        "title": "Bab yang baru",
+        "description": "Kini kami melangkah bersama, membawa cinta dan doa orang-orang tersayang ke dalam cerita berikutnya."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "09.00 - 10.30 WIB",
+        "venue": "Ruby Palace Ballroom",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "18.00 - 21.00 WIB",
+        "venue": "Ruby Palace Ballroom",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Arsen & Naura",
+    "musicEnabled": true,
+    "musicUrl": "",
+    "agenda": [
+      {
+        "time": "08.30",
+        "title": "Penyambutan keluarga",
+        "description": "Bersiap untuk prosesi bersama keluarga terdekat."
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah",
+        "description": "Mengikat janji untuk perjalanan seumur hidup."
+      },
+      {
+        "time": "18.00",
+        "title": "Resepsi dan makan malam",
+        "description": "Merayakan kebahagiaan bersama tamu undangan."
+      }
+    ],
+    "prayers": [
+      {
+        "title": "Doa untuk perjalanan kami",
+        "text": "Semoga rumah yang kami bangun selalu dipenuhi kasih, kesabaran, dan rasa syukur.",
+        "arabic": "",
+        "source": ""
+      }
+    ]
+  },
+  "platinum-oasis-01": {
+    "image": "/assets/png/pearl_oasis/latar.webp",
+    "date": "Sabtu, 26 Februari 2028",
+    "targetDate": "2028-02-26T09:00:00+07:00",
+    "groom": {
+      "name": "Rayyan",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80"
+    },
+    "bride": {
+      "name": "Aluna",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Saat cerita bermula",
+        "description": "Sebuah pertemuan sederhana berubah menjadi percakapan yang selalu ingin kami lanjutkan."
+      },
+      {
+        "date": "2026",
+        "title": "Memilih untuk sejalan",
+        "description": "Dalam banyak perjalanan dan hal kecil sehari-hari, kami menemukan rumah pada satu sama lain."
+      },
+      {
+        "date": "2028",
+        "title": "Bab yang baru",
+        "description": "Kini kami melangkah bersama, membawa cinta dan doa orang-orang tersayang ke dalam cerita berikutnya."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "09.00 - 10.30 WIB",
+        "venue": "Pearl Oasis Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Sabtu, 26 Februari 2028",
+        "time": "18.00 - 21.00 WIB",
+        "venue": "Pearl Oasis Garden",
+        "address": "Jakarta Selatan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Rayyan & Aluna",
+    "musicEnabled": true,
+    "musicUrl": "",
+    "agenda": [
+      {
+        "time": "08.30",
+        "title": "Penyambutan keluarga",
+        "description": "Bersiap untuk prosesi bersama keluarga terdekat."
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah",
+        "description": "Mengikat janji untuk perjalanan seumur hidup."
+      },
+      {
+        "time": "18.00",
+        "title": "Resepsi dan makan malam",
+        "description": "Merayakan kebahagiaan bersama tamu undangan."
+      }
+    ],
+    "prayers": [
+      {
+        "title": "Doa untuk perjalanan kami",
+        "text": "Semoga rumah yang kami bangun selalu dipenuhi kasih, kesabaran, dan rasa syukur.",
+        "arabic": "",
+        "source": ""
+      }
+    ]
   }
 }
