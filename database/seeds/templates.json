@@ -598,5 +598,45 @@
     "packageId": "silver",
     "description": "Malam gala charcoal dan champagne gold dengan kolom Art Deco, anggrek ivory, serta detail geometris.",
     "img": "/assets/thumbnails/corporate-gala-01-afa4d6565843.webp"
+  },
+  {
+    "id": "amalfi-citrus-wedding-01",
+    "name": "Amalfi Citrus Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Taman citrus Mediterania dengan lemon, porselen biru, bunga ivory, dan nuansa hangat.",
+    "img": "/assets/thumbnails/amalfi-citrus-wedding-01-94be49f0b8d7.webp"
+  },
+  {
+    "id": "amethyst-orchid-wedding-01",
+    "name": "Amethyst Orchid Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Anggrek ivory dan lavender pada amethyst dengan detail emas yang elegan.",
+    "img": "/assets/thumbnails/amethyst-orchid-wedding-01-3bdea101a3f5.webp"
+  },
+  {
+    "id": "scarlet-camellia-wedding-01",
+    "name": "Scarlet Camellia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Camellia scarlet dan ivory dengan daun olive serta aksen kisi emas.",
+    "img": "/assets/thumbnails/scarlet-camellia-wedding-01-f5ada82ac90e.webp"
+  },
+  {
+    "id": "platinum-venezia-01",
+    "name": "Luna Venezia Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun bergaya Venesia, wisteria, taman malam berlapis, cover amplop, dan galeri Platinum.",
+    "img": "/assets/thumbnails/platinum-venezia-01-eccee60d4666.webp"
+  },
+  {
+    "id": "platinum-winter-01",
+    "name": "Ivory Winter Palace Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Istana ivory, pohon fir bersalju, mawar putih, lanskap musim dingin, dan galeri Platinum.",
+    "img": "/assets/thumbnails/platinum-winter-01-7b20c5b660c5.webp"
   }
 ]
