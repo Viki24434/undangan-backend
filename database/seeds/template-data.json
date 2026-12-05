@@ -3949,5 +3949,188 @@
       },
       "native": {}
     }
+  },
+  "platinum-bali-01": {
+    "image": "/assets/png/platinum_bali/latar.webp",
+    "date": "Minggu, 20 Agustus 2028",
+    "targetDate": "2028-08-20T09:00:00+07:00",
+    "groom": {
+      "name": "Arya",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Sekar",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Pertemuan yang berkesan",
+        "description": "Sebuah pertemuan sederhana menjadi awal perjalanan kami."
+      },
+      {
+        "date": "2026",
+        "title": "Tumbuh bersama",
+        "description": "Kami saling mendukung dan memantapkan langkah dengan restu keluarga."
+      },
+      {
+        "date": "2027",
+        "title": "Memulai babak baru",
+        "description": "Bersama orang-orang terkasih, kami merayakan awal kehidupan baru."
+      }
+    ],
+    "events": [
+      {
+        "title": "Prosesi Pernikahan",
+        "date": "Minggu, 20 Agustus 2028",
+        "time": "09.00?11.00 WITA",
+        "venue": "Taman Sekar Arum",
+        "address": "Denpasar, Bali",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Denpasar+Bali"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 20 Agustus 2028",
+        "time": "12.00?15.00 WITA",
+        "venue": "Taman Sekar Arum",
+        "address": "Denpasar, Bali",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Denpasar+Bali"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Arya & Sekar"
+  },
+  "platinum-betawi-01": {
+    "image": "/assets/png/platinum_betawi/latar.webp",
+    "date": "Minggu, 17 September 2028",
+    "targetDate": "2028-09-17T09:00:00+07:00",
+    "groom": {
+      "name": "Fahri",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Zahra",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Awal cerita",
+        "description": "Pertemuan sederhana mempertemukan kami dalam cerita yang hangat."
+      },
+      {
+        "date": "2026",
+        "title": "Restu keluarga",
+        "description": "Dua keluarga bertemu untuk menyambut rencana bahagia kami."
+      },
+      {
+        "date": "2027",
+        "title": "Satu janji",
+        "description": "Dengan doa dan restu orang tua, kami siap melangkah bersama."
+      }
+    ],
+    "events": [
+      {
+        "title": "Akad Nikah",
+        "date": "Minggu, 17 September 2028",
+        "time": "09.00–10.00 WIB",
+        "venue": "Taman Kebaya Betawi",
+        "address": "Jakarta Selatan, DKI Jakarta",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 17 September 2028",
+        "time": "11.00–14.00 WIB",
+        "venue": "Taman Kebaya Betawi",
+        "address": "Jakarta Selatan, DKI Jakarta",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta+Selatan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Fahri & Zahra"
+  },
+  "platinum-batak-01": {
+    "image": "/assets/png/platinum_batak/latar.webp",
+    "date": "Minggu, 15 Oktober 2028",
+    "targetDate": "2028-10-15T09:00:00+07:00",
+    "groom": {
+      "name": "Daniel",
+      "father": "Budi Santoso",
+      "mother": "Siti Aminah",
+      "photo": "/assets/images/defaults/pengantin_pria.webp"
+    },
+    "bride": {
+      "name": "Maria",
+      "father": "Ahmad Wijaya",
+      "mother": "Linda Kusuma",
+      "photo": "/assets/images/defaults/pengantin_wanita.webp"
+    },
+    "stories": [
+      {
+        "date": "2024",
+        "title": "Pertemuan pertama",
+        "description": "Dari sebuah perkenalan, kami mulai berbagi cerita dan mengenal satu sama lain."
+      },
+      {
+        "date": "2026",
+        "title": "Bersama keluarga",
+        "description": "Dengan restu kedua keluarga, kami memantapkan langkah menuju pernikahan."
+      },
+      {
+        "date": "2027",
+        "title": "Hari bahagia",
+        "description": "Kami menyambut awal kehidupan baru bersama orang-orang terkasih."
+      }
+    ],
+    "events": [
+      {
+        "title": "Prosesi Pernikahan",
+        "date": "Minggu, 15 Oktober 2028",
+        "time": "09.00?11.00 WIB",
+        "venue": "Sopo Ulos Garden",
+        "address": "Medan, Sumatera Utara",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Medan"
+      },
+      {
+        "title": "Resepsi",
+        "date": "Minggu, 15 Oktober 2028",
+        "time": "12.00?15.00 WIB",
+        "venue": "Sopo Ulos Garden",
+        "address": "Medan, Sumatera Utara",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Medan"
+      }
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=500&q=80",
+      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=500&q=80",
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80"
+    ],
+    "banks": [],
+    "wishes": [],
+    "title": "Daniel & Maria"
   }
 }

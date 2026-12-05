@@ -470,5 +470,29 @@
     "packageId": "silver",
     "description": "Aqiqah lembut bernuansa powder blue dan ivory, dengan boneka beruang, awan, pita, serta bintang emas.",
     "img": "/assets/thumbnails/cloud-bear-aqiqah-01-17d513e4318a.webp"
+  },
+  {
+    "id": "platinum-bali-01",
+    "name": "Bali Sekar Arum Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Candi bentar, palem tropis, bunga kamboja, dan ornamen Bali asli dalam cover surat serta lanskap sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-bali-01-76a79da470c8.webp"
+  },
+  {
+    "id": "platinum-betawi-01",
+    "name": "Betawi Kebaya Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah kebaya, dekor Betawi warna-warni, kain dan cucuk sanggul dengan cover surat serta taman berlapis Platinum.",
+    "img": "/assets/thumbnails/platinum-betawi-01-dc6f72226c2e.webp"
+  },
+  {
+    "id": "platinum-batak-01",
+    "name": "Batak Ulos Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah bolon, lanskap dataran tinggi, ulos dan ornamen Batak asli dengan cover surat serta galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-batak-01-df9449d53b9c.webp"
   }
 ]

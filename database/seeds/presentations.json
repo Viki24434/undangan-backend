@@ -1170,5 +1170,71 @@
       "wishes": 2,
       "closing": 3
     }
+  },
+  "platinum-bali-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-bali",
+    "palette": [
+      "#faf3e7",
+      "#a37835",
+      "#eddfc9"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-betawi-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-betawi",
+    "palette": [
+      "#102b23",
+      "#e0bb6a",
+      "#1c3c30"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 2,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-batak-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-batak",
+    "palette": [
+      "#191717",
+      "#ceaa75",
+      "#302322"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
   }
 }
