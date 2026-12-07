@@ -1,4 +1,5 @@
 .env
+/.vscode/sftp.json
 data/
 storage/*
 !storage/.gitignore
